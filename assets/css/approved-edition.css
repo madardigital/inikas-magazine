@@ -522,3 +522,21 @@ h2.sec{font:700 clamp(1.6rem,4vw,2.3rem) var(--hf);margin:34px 0 14px;display:fl
 
 /* Center the footer account links above the copyright. */
 .foot>.social-links{justify-content:center;width:100%;margin:0;padding:12px 20px 20px}
+
+/* The audiovisual dialogue uses the magazine palette and native video controls. */
+.art.media-article>.hdr>.fig{display:none}
+.dialogue-player{margin:24px 0;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 15px 40px -30px var(--plum)}
+.dialogue-heading{display:flex;align-items:center;gap:14px;padding:18px;background:linear-gradient(120deg,rgba(171,144,185,.18),transparent)}
+.dialogue-mic{display:grid;place-items:center;flex:none;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;color:var(--acc);background:var(--bg)}
+.dialogue-mic svg{width:25px;height:25px}
+.dialogue-heading strong{font:700 1.15rem/1.5 var(--hf);color:var(--acc)}
+.art-body .dialogue-heading p{font-size:.9rem;color:var(--mut);margin:3px 0 0;line-height:1.6}
+.dialogue-duration{margin-inline-start:auto;color:var(--mut);font-variant-numeric:tabular-nums;font-size:.88rem}
+.dialogue-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#211a29}
+.dialogue-waves{display:flex;align-items:center;justify-content:center;gap:5px;height:65px;padding:12px 18px;background:linear-gradient(90deg,transparent,rgba(171,144,185,.12),transparent)}
+.dialogue-waves i{display:block;height:var(--height);width:4px;border-radius:8px;background:var(--mauve);transform:scaleY(.3);transform-origin:center;opacity:.65}
+.dialogue-player.is-playing .dialogue-waves i{animation:dialogue-wave .8s ease-in-out infinite alternate;animation-delay:calc(var(--bar)*-.09s);opacity:1;background:var(--acc)}
+@keyframes dialogue-wave{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.dialogue-player.is-playing .dialogue-waves i{animation:none;transform:scaleY(.55)}}
+[data-motion=off] .dialogue-player.is-playing .dialogue-waves i{animation:none;transform:scaleY(.55)}
+@media(max-width:480px){.dialogue-heading{padding:14px;gap:10px}.dialogue-mic{width:42px;height:42px}.dialogue-waves{gap:4px}.dialogue-heading strong{font-size:1.05rem}}

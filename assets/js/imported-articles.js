@@ -14,3 +14,18 @@ window.initImportedArticle=function(root){
  body.querySelectorAll('[data-lightbox]').forEach(function(btn){btn.onclick=function(){var image=btn.querySelector('img');if(!image)return;var dlg=document.createElement('dialog');dlg.className='import-lightbox';var close=document.createElement('button');close.type='button';close.textContent='×';close.setAttribute('aria-label','إغلاق الصورة');var large=document.createElement('img');large.src=image.src;large.alt=image.alt;dlg.append(close,large);document.body.appendChild(dlg);function finish(){dlg.close();dlg.remove();btn.focus()}close.onclick=finish;dlg.onclick=function(e){if(e.target===dlg)finish()};dlg.addEventListener('cancel',function(e){e.preventDefault();finish()});dlg.showModal()}});
 };
 
+
+/* Keep the visual waves synchronized with user-initiated video playback. */
+(function(){
+ var prior=window.initImportedArticle;
+ window.initImportedArticle=function(root){
+  if(prior)prior(root);
+  root.querySelectorAll('.dialogue-player').forEach(function(player){
+   var media=player.querySelector('video');if(!media)return;
+   function sync(){player.classList.toggle('is-playing',!media.paused&&!media.ended&&!media.seeking&&!document.hidden)}
+   ['play','playing','pause','ended','seeking','seeked','waiting','error'].forEach(function(name){media.addEventListener(name,name==='waiting'?function(){player.classList.remove('is-playing')}:sync)});
+   document.addEventListener('visibilitychange',sync);sync();
+   window.addEventListener('hashchange',function cleanup(){media.pause();document.removeEventListener('visibilitychange',sync);window.removeEventListener('hashchange',cleanup)},{once:true});
+  });
+ };
+})();
