@@ -1,0 +1,1 @@
+try{var d=document.documentElement,t=localStorage.getItem('inikas-theme');if(!t)t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';d.dataset.theme=t;if(localStorage.getItem('inikas-motion')==='off')d.dataset.motion='off'}catch(e){}

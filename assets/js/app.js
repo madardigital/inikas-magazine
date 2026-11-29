@@ -1,15 +1,19 @@
+
+var INIKAS_ASSETS={"assets/images/offers-0.webp": "assets/images/offers-0.webp", "assets/images/stereotype-0.webp": "assets/images/stereotype-0.webp", "assets/images/news-sfda.svg": "assets/images/news-sfda.svg", "assets/images/news-tech.webp": "assets/images/news-tech.webp", "assets/images/article-self-acceptance.jpg": "assets/images/article-self-acceptance.jpg", "assets/images/report-patient.jpg": "assets/images/report-patient.jpg", "assets/images/logo-inikas.png": "assets/images/logo-inikas.png", "assets/images/stereotype-2.webp": "assets/images/stereotype-2.webp", "assets/images/news-rf.jpg": "assets/images/news-rf.jpg", "assets/images/news-reach.webp": "assets/images/news-reach.webp", "assets/images/report-beauty-bill.jpg": "assets/images/report-beauty-bill.jpg", "assets/images/article-ageing.jpg": "assets/images/article-ageing.jpg", "assets/images/article-social-pressure.jpg": "assets/images/article-social-pressure.jpg", "assets/images/harm-0.webp": "assets/images/harm-0.webp", "assets/images/interview-rimas.jpg": "assets/images/interview-rimas.jpg", "assets/images/cover.jpg": "assets/images/cover.jpg", "assets/images/stereotype-5.webp": "assets/images/stereotype-2.webp", "assets/images/news-travel.jpg": "assets/images/news-travel.jpg", "assets/images/stereotype-1.webp": "assets/images/stereotype-1.webp", "assets/images/news-stats.jpg": "assets/images/news-stats.jpg", "assets/images/news-health.png": "assets/images/news-health.png", "assets/images/stereotype-4.webp": "assets/images/stereotype-1.webp", "assets/images/report-non-surgery.jpg": "assets/images/report-non-surgery.jpg", "assets/images/stereotype-3.webp": "assets/images/stereotype-0.webp"};window.MAG.articles.forEach(function(a){a.img=INIKAS_ASSETS["assets/images/"+a.img]||a.img;if(a.bodyHtml){Object.keys(INIKAS_ASSETS).forEach(function(k){a.bodyHtml=a.bodyHtml.split(k).join(INIKAS_ASSETS[k])})}});
+window.MAG.articles.forEach(function(a){if(a.id==="self"){a.img="assets/images/edition-f767c988d87002a5.jpg";a.alt="امرأة محجبة تتأمل انعكاس وجهها في المرآة";a.pos="38% 40%";}});
 (function(){
 var M=window.MAG,$=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
-var main=$('#main'),IM='assets/images/',RMQ=matchMedia('(prefers-reduced-motion:reduce)'),DE=document.documentElement;
+var main=$('#main'),IM='',RMQ=matchMedia('(prefers-reduced-motion:reduce)'),DE=document.documentElement;
 function reduced(){return RMQ.matches||DE.dataset.motion==='off'}
 var TEAM=["العنود فيصل السحيمي","سميه مازن خلاف","رزان علي القرني","ساره مسند الحربي","مودة سُليمان","منيه المدني","هيفاء منير السهلي","روان عبدالعزيز الحربي","رفاه محمد","وعد دخيل الله الجهني","جوري عبدالعزيز"];
 var ORDER=["self-acceptance","beauty-bill","rimas","ageing","social-pressure"];
-var A=ORDER.map(function(id){return M.articles.filter(function(a){return a.id===id})[0]});
+var A=ORDER.map(function(id){return M.articles.filter(function(a){return a.id===id})[0]}).filter(Boolean).concat(M.articles.filter(function(a){return ORDER.indexOf(a.id)===-1}));
 var INTRO=[["من نحن","في انعكاس، ننظر إلى الجمال من أكثر من زاوية، ونروي ما وراء الصورة."],["هدفنا","أن نقدّم للقارئ معلومة واضحة وسؤالًا يستحق التفكير قبل أن يقرر ما يخص مظهره."],["رسالتنا","أن نبحث عمّا وراء الصورة والمظهر، ونفتح نقاشًا هادئًا حول القرارات والتجارب التي تستحق أن تُروى."]];
 function norm(s){return(s||'').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').toLowerCase()}
 function href(a){return'#/a/'+a.id}
 function sec(id){return M.sections.filter(function(s){return s.id===id})[0]}
-function excerpt(a){var p=(a.body||[]).filter(function(b){return typeof b==='string'})[0];return p||''}
+function excerpt(a){if(a.excerpt)return a.excerpt;var p=(a.body||[]).filter(function(b){return typeof b==='string'})[0];return p||''}
+var SOCIAL="<nav class=\"social-links\" aria-label=\"حسابات انعكاس\"><a href=\"https://www.instagram.com/en3kas.media\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"انعكاس على إنستغرام\" title=\"إنستغرام\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1\"/></svg></a><a href=\"https://x.com/en3kasmedia\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"انعكاس على إكس\" title=\"إكس\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l8.2-9.4L.8 2h6.5l4.5 6.7L18.9 2ZM17.8 20h1.8L6.3 3.9H4.4L17.8 20Z\"/></svg></a><a href=\"https://www.tiktok.com/@en3kas0\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"انعكاس على تيك توك\" title=\"تيك توك\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M16 2h-4v13.5a3 3 0 1 1-2-2.83V8.55A7 7 0 1 0 16 15.5V8.9a10 10 0 0 0 6 2V7a6 6 0 0 1-6-5Z\"/></svg></a></nav>";
 // nav
 var NAVH='<a href="#/">الرئيسية</a>'+M.sections.map(function(s){return'<a href="#/s/'+s.id+'">'+s.t+'</a>'}).join('')+'<a href="#/about">عن انعكاس</a>';
 $('#nav').innerHTML=NAVH;
@@ -17,12 +21,14 @@ $('#nav').innerHTML=NAVH;
 var one=A.map(function(a){return'<a href="'+href(a)+'"><b>'+a.kind+'</b>'+a.title+'</a>'}).join('<i>|</i>')+'<i>|</i>';
 var G=one+one;
 $('#ttrack').innerHTML='<div class="tg">'+G+'</div><div class="tg" aria-hidden="true">'+G.replace(/<a /g,'<a tabindex="-1" ')+'</div>';
+$('#ttrack').style.animationDuration=Math.max(75,A.length*15)+'s';
 var tv=$('.tview'),tt;tv.addEventListener('touchstart',function(){clearTimeout(tt);$('#ttrack').classList.add('paused')},{passive:true});tv.addEventListener('touchend',function(){tt=setTimeout(function(){$('#ttrack').classList.remove('paused')},2500)},{passive:true});
 // theme + motion
 $('#btnTheme').onclick=function(){var t=DE.dataset.theme==='dark'?'light':'dark';DE.dataset.theme=t;try{localStorage.setItem('inikas-theme',t)}catch(e){}};
 // drawer
 var dr=document.createElement('div');dr.id='drawer';dr.className='drawer';
-dr.innerHTML='<div class="dback" data-x></div><aside class="dpanel" role="dialog" aria-modal="true" aria-label="قائمة المجلة"><div class="dh"><img src="'+IM+'logo-inikas.png?v=20261123-correct" alt="انعكاس"><button class="ib" id="dclose" aria-label="إغلاق القائمة">✕</button></div><nav>'+NAVH+'</nav></aside>';
+dr.innerHTML='<div class="dback" data-x></div><aside class="dpanel" role="dialog" aria-modal="true" aria-label="قائمة المجلة"><div class="dh"><img src="'+IM+'assets/images/logo-inikas.png" alt="انعكاس"><button class="ib" id="dclose" aria-label="إغلاق القائمة">✕</button></div><nav>'+NAVH+'</nav></aside>';
+dr.querySelector('.dpanel').insertAdjacentHTML('beforeend',SOCIAL);
 document.body.appendChild(dr);
 var bm=$('#btnMenu');
 function dopen(o){dr.classList.toggle('open',o);bm.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)$('#dclose').focus();else bm.focus()}
@@ -34,32 +40,34 @@ function openOv(html,focus){last=document.activeElement;ov.innerHTML='<div class
 function closeOv(){ov.hidden=true;ov.innerHTML='';document.body.style.overflow='';last&&last.focus&&last.focus()}
 ov.addEventListener('click',function(e){if(e.target===ov||e.target.closest('[data-close]')||e.target.closest('a'))closeOv()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(!ov.hidden)closeOv();else if(dr.classList.contains('open'))dopen(false)}if(e.key==='/'&&ov.hidden&&!/input|textarea/i.test(e.target.tagName)){e.preventDefault();$('#btnSearch').click()}});
-function idxText(a){return norm([a.title,a.kind,sec(a.sec).t,a.id==='rimas'?'ريماس عبدالله':'',(a.body||[]).map(function(b){return typeof b==='string'?b:b.h||b.q||b.a||(b.box?b.box+' '+b.rows.join(' '):'')}).join(' '),(a.note||'')].join(' '))}
+function idxText(a){return norm([a.title,a.kind,sec(a.sec).t,a.searchText||'',a.id==='rimas'?'ريماس عبدالله':'',(a.body||[]).map(function(b){return typeof b==='string'?b:b.h||b.q||b.a||(b.box?b.box+' '+b.rows.join(' '):'')}).join(' '),(a.note||'')].join(' '))}
 $('#btnSearch').onclick=function(){
  openOv('<div class="row"><h2>بحث</h2><button class="ib" data-close aria-label="إغلاق">✕</button></div><input id="q" type="search" placeholder="ابحث في العناوين والمتون والتصنيفات" aria-label="بحث"><div class="res" id="res" aria-live="polite"></div>','#q');
  var q=$('#q'),r=$('#res');q.oninput=function(){var v=norm(q.value.trim());if(!v){r.innerHTML='';return}
   var h=A.filter(function(a){return idxText(a).indexOf(v)>-1});
   r.innerHTML=h.length?h.map(function(a){return'<a href="'+href(a)+'"><small>'+a.kind+'</small><br>'+a.title+'</a>'}).join(''):'<p class="soon">لا توجد نتائج مطابقة.</p>'}};
 // footer
-$('#foot').innerHTML='<div class="fwrap"><div><strong class="fbrand">انعكاس | ما خلف المرآة</strong><p class="ftag">ليست الصورة كل الحكاية.</p></div><nav class="flinks" aria-label="روابط سريعة">'+NAVH+'</nav></div><div class="fbot"><span class="copyright">جميع الحقوق محفوظة لمجلة انعكاس 2026</span><button id="mot" class="flink" aria-pressed="false"></button></div>';
+$('#foot').innerHTML='<div class="fwrap"><div><strong class="fbrand">انعكاس | ما خلف المرآة</strong><p class="ftag">ليست الصورة كل الحكاية.</p></div><nav class="flinks" aria-label="روابط سريعة">'+NAVH+'</nav></div>'+SOCIAL+'<div class="fbot"><span class="copyright">جميع الحقوق محفوظة لمجلة انعكاس 2026</span><button id="mot" class="flink" aria-pressed="false"></button></div>';
 function motLabel(){var off=DE.dataset.motion==='off';$('#mot').setAttribute('aria-pressed',off);$('#mot').textContent=off?'تشغيل الحركة':'تقليل الحركة'}
 $('#mot').onclick=function(){if(DE.dataset.motion==='off'){delete DE.dataset.motion;try{localStorage.removeItem('inikas-motion')}catch(e){}}else{DE.dataset.motion='off';try{localStorage.setItem('inikas-motion','off')}catch(e){}}motLabel()};motLabel();
 // cards
-var IMG=function(a){return'<img loading="lazy" src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+'">'};
+var IMG=function(a){return'<img loading="lazy" src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+';object-fit:'+(a.fit||'cover')+';'+(a.fit==='contain'?'background:#fff;padding:20px;':'')+'">'};
 function lead(a){return'<a class="c lead" href="'+href(a)+'"><div class="ph">'+IMG(a)+'</div><div class="tx"><span class="kd">'+a.kind+'</span><h3>'+a.title+'</h3><p>'+excerpt(a)+'</p><em>اقرأ المادة ←</em></div></a>'}
 function over(a){return'<a class="c over" href="'+href(a)+'">'+IMG(a)+'<div class="tx glass"><span class="kd">'+a.kind+'</span><h3>'+a.title+'</h3><p>'+excerpt(a)+'</p></div></a>'}
 function side(a,cl){return'<a class="c '+(cl||'side')+'" href="'+href(a)+'"><div class="tx"><span class="kd">'+a.kind+'</span><h3>'+a.title+'</h3><p>'+excerpt(a)+'</p></div><div class="ph">'+IMG(a)+'</div></a>'}
 function card(a){return side(a,'side plain')}
+function editionCard(a,i){return side(a,'edition-card '+(i%3===2?'edition-feature':'edition-brief'))}
+function initEdition(){var shown=6,button=$('#edition-more'),grid=$('#edition-grid');if(!button)return;if(A.length<=shown)button.hidden=true;button.onclick=function(){var batch=A.slice(shown,shown+6);grid.insertAdjacentHTML('beforeend',batch.map(function(a,i){return editionCard(a,shown-3+i)}).join(''));shown+=batch.length;if(shown>=A.length){button.hidden=true;}else{button.textContent='عرض المزيد ↓'};var first=grid.children[shown-batch.length-3];if(first){first.focus({preventScroll:true})}}}
 function home(){
  var c=A[0];
- main.innerHTML='<section class="hero"><div class="htx"><img class="logo" src="'+IM+'logo-inikas.png?v=20261123-correct" alt="انعكاس: ما خلف المرآة"><h1>ليست الصورة <span class="grad">كل الحكاية</span></h1><p class="lead">خلف كل ملامح إنسان وتجربة وسياق وسؤال. نقرأ ما لا تُظهره المرآة.</p><a class="btn" href="'+href(c)+'">ابدأ القراءة</a></div><div class="mirror"><img fetchpriority="high" src="'+IM+'cover.jpg" alt="تصميم لامرأة أمام مرآة"></div></section>'
+ main.innerHTML='<section class="hero"><div class="htx"><img class="logo" src="'+IM+'assets/images/logo-inikas.png" alt="انعكاس: ما خلف المرآة"><h1>ليست الصورة <span class="grad">كل الحكاية</span></h1><p class="lead">خلف كل ملامح إنسان وتجربة وسياق وسؤال. نقرأ ما لا تُظهره المرآة.</p><a class="btn" href="'+href(c)+'">ابدأ القراءة</a></div><div class="mirror"><img fetchpriority="high" src="'+IM+'assets/images/cover.jpg" alt="تصميم لامرأة أمام مرآة"></div></section>'
  +'<section class="intro reveal" aria-label="تعريف بالمجلة">'+INTRO.map(function(i){return'<div><h2>'+i[0]+'</h2><p>'+i[1]+'</p></div>'}).join('')+'</section>'
  +'<div class="wrap"><h2 class="sec reveal">مختارات انعكاس</h2><div class="slider reveal" aria-roledescription="معرض" aria-label="مختارات انعكاس"><div class="strack" id="st" tabindex="0">'
- +A.map(function(a,i){return'<article class="slide" aria-label="'+(i+1)+' من '+A.length+'"><img '+(i?'loading="lazy" ':'')+'src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+'"><div class="txt"><div class="k glass">'+a.kind+'</div><h3>'+a.title+'</h3><a class="btn" href="'+href(a)+'">اقرأ المادة</a></div></article>'}).join('')
+ +A.map(function(a,i){return'<article class="slide" aria-label="'+(i+1)+' من '+A.length+'"><img '+(i?'loading="lazy" ':'')+'src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+';object-fit:'+(a.fit||'cover')+';'+(a.fit==='contain'?'background:#fff;padding:20px;':'')+'"><div class="txt"><div class="k glass">'+a.kind+'</div><h3>'+a.title+'</h3><a class="btn" href="'+href(a)+'">اقرأ المادة</a></div></article>'}).join('')
  +'</div><div class="sctl"><button class="ib" id="sn" aria-label="السابق">→</button><div class="dots" id="dots">'+A.map(function(_,i){return'<button aria-label="الشريحة '+(i+1)+'"></button>'}).join('')+'</div><button class="ib" id="sx" aria-label="التالي">←</button></div></div>'
- +'<h2 class="sec reveal">ملفات وقضايا انعكاس</h2><div class="files reveal">'+lead(A[0])+over(A[1])+side(A[2],'side wide')+side(A[3],'side vert')+side(A[4],'side vert')+'</div>'
+ +'<section class="dossiers" aria-labelledby="dossiers-title"><h2 class="sec reveal" id="dossiers-title">ملفات وقضايا انعكاس</h2><div class="files reveal">'+lead(A[0])+over(A[1])+side(A[2],'side wide')+'</div><div class="edition-grid" id="edition-grid">'+A.slice(3,6).map(editionCard).join('')+'</div><div class="edition-more"><button type="button" class="btn" id="edition-more" aria-controls="edition-grid">عرض المزيد <span aria-hidden="true">↓</span></button></div></section>'
  +'<h2 class="sec reveal">استكشف المجلة</h2><ol class="explore reveal">'+M.sections.concat([{id:'about',t:'عن انعكاس',d:'من نحن، هدفنا، رسالتنا، وفريق العمل.',about:1}]).map(function(s,i){var n=A.filter(function(a){return a.sec===s.id}).length;return'<li><a href="'+(s.about?'#/about':'#/s/'+s.id)+'"><span class="no">'+String(i+1).padStart(2,'0')+'</span><span class="nm">'+s.t+'</span><span class="ct">'+(s.about?'':(n?n+(n>1?' مواد':' مادة'):'قريبًا'))+'</span><span class="ar">←</span></a></li>'}).join('')+'</ol></div>';
- slider();reveal()}
+ slider();reveal();initEdition()}
 function reveal(){var els=$$('.reveal');if(reduced()||!window.IntersectionObserver){els.forEach(function(e){e.classList.add('in')});return}
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e)})}
 function slider(){
@@ -80,8 +88,9 @@ function article(id){var a=A.filter(function(x){return x.id===id})[0];if(!a)retu
  document.title=a.title+' | انعكاس';
  var rel=A.filter(function(x){return x!==a}).slice(0,3);
  function blk(b){if(typeof b==='string')return'<p>'+b+'</p>';if(b.h)return'<h2 class="sub">'+b.h+'</h2>';if(b.q)return'<p class="qq">'+b.q+'</p>';if(b.a)return'<p class="aa">'+b.a+'</p>';if(b.box)return'<aside class="box"><strong>'+b.box+'</strong>'+b.rows.map(function(r){return'<div><span>'+r[0]+'</span><b>'+r[1]+'</b></div>'}).join('')+'</aside>';return''}
- var body='<div class="art-body">'+a.body.map(blk).join('')+(a.note?'<p class="note">'+a.note+'</p>':'')+'</div>'+(a.src?'<div class="srcs"><h2>'+a.srcTitle+'</h2><ol>'+a.src.map(function(s){return'<li>'+s[0]+(s[1]?'<br><a href="'+s[1]+'" target="_blank" rel="noopener">'+s[1]+'</a>':'')+'</li>'}).join('')+'</ol></div>':'');
- main.innerHTML='<article class="art"><nav class="abar" aria-label="أدوات القراءة"><button id="bk">→ رجوع</button><button id="sh">مشاركة</button><button id="cp">نسخ الرابط</button><button id="fp" aria-label="تكبير الخط">أ+</button><button id="fm" aria-label="تصغير الخط">أ−</button><button id="rd" aria-pressed="false">وضع القراءة</button></nav><header class="hdr"><div class="kick">'+a.kind+' · '+sec(a.sec).t+'</div><h1 style="font:700 clamp(1.8rem,5vw,2.8rem)/1.25 var(--hf);margin:.2em 0">'+a.title+'</h1><div class="fig"><img src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+'">'+(a.imgNote?'<p class="imgnote">'+a.imgNote+'</p>':'')+'</div></header>'+body+'<div class="related"><h2 class="sec">اقرأ أيضًا</h2><div class="list" style="grid-template-columns:1fr">'+rel.map(card).join('')+'</div></div></article>';
+ var body='<div class="art-body'+(a.bodyHtml?' imported-body':'')+'">'+(a.bodyHtml||a.body.map(blk).join(''))+(a.note?'<p class="note">'+a.note+'</p>':'')+'</div>'+(a.src?'<div class="srcs"><h2>'+a.srcTitle+'</h2><ol>'+a.src.map(function(s){return'<li>'+s[0]+(s[1]?'<br><a href="'+s[1]+'" target="_blank" rel="noopener">'+s[1]+'</a>':'')+'</li>'}).join('')+'</ol></div>':'');
+ main.innerHTML='<article class="art"><nav class="abar" aria-label="أدوات القراءة"><button id="bk">→ رجوع</button><button id="sh">مشاركة</button><button id="cp">نسخ الرابط</button><button id="fp" aria-label="تكبير الخط">أ+</button><button id="fm" aria-label="تصغير الخط">أ−</button><button id="rd" aria-pressed="false">وضع القراءة</button></nav><header class="hdr"><div class="kick">'+a.kind+' · '+sec(a.sec).t+'</div><h1 style="font:700 clamp(1.8rem,5vw,2.8rem)/1.25 var(--hf);margin:.2em 0">'+a.title+'</h1>'+(a.byline?'<p class="byline">'+a.byline+'</p>':'')+'<div class="fig"><img src="'+IM+a.img+'" alt="'+a.alt+'" style="object-position:'+a.pos+';object-fit:'+(a.fit||'cover')+';'+(a.fit==='contain'?'background:#fff;padding:20px;':'')+'">'+(a.imgNote?'<p class="imgnote">'+a.imgNote+'</p>':'')+'</div></header>'+body+'<div class="related"><h2 class="sec">اقرأ أيضًا</h2><div class="list" style="grid-template-columns:1fr">'+rel.map(card).join('')+'</div></div></article>';
+ if(window.initImportedArticle)window.initImportedArticle(main);
  var fs=parseFloat(getComputedStyle(DE).getPropertyValue('--fs'))||1.08;
  function sf(v){fs=Math.min(1.6,Math.max(.9,v));DE.style.setProperty('--fs',fs+'rem')}
  $('#fp').onclick=function(){sf(fs+.1)};$('#fm').onclick=function(){sf(fs-.1)};
@@ -97,3 +106,4 @@ function route(){
 addEventListener('hashchange',route);route();
 addEventListener('scroll',function(){var e=DE,m=e.scrollHeight-innerHeight;$('#progress').style.transform='scaleX('+(m>0&&/#\/a\//.test(location.hash)?e.scrollTop/m:0)+')'},{passive:true});
 })();
+
