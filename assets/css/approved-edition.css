@@ -555,4 +555,5 @@ h2.sec{font:700 clamp(1.6rem,4vw,2.3rem) var(--hf);margin:34px 0 14px;display:fl
 @media(max-width:640px){.intro-sketch{padding:22px 16px 26px}.intro-sketch-play{width:56px;height:56px}.intro-sketch>p{font-size:.9rem}}
 
 /* Newspaper-style author names beneath material headings. */
-.art .hdr .byline{font-family:var(--bf,inherit);font-size:1rem;font-weight:500;line-height:1.8;margin:.8rem 0 1.4rem;text-align:right;overflow-wrap:anywhere;color:inherit;}
+.art .hdr .byline{font-family:var(--bf,inherit);font-size:1rem;font-weight:500;line-height:1.8;margin:.8rem 0 1.4rem;text-align:right;overflow-wrap:anywhere;color:inherit;position:relative;padding-inline-start:12px;}
+.art .hdr .byline::before{content:"";position:absolute;inset-inline-start:0;top:.25em;width:2px;height:1.3em;background:var(--mauve);border-radius:2px;}
