@@ -79,7 +79,7 @@ window.MAG.references = {
   ],
   "reach": [
     [
-      "الموقع الرسمي لمؤتمر REACH 2026",
+      "أكاديمية REACH، المؤتمر السنوي للطب التجديدي والتجميل، جدة، ٢٠٢٦",
       "https://www.reach.academy/"
     ],
     [
@@ -93,11 +93,11 @@ window.MAG.references = {
   ],
   "beauty-one-template": [
     [
-      "دراسة عربية – جامعة عمار ثليجي،  مساهمة اتباع معايير الجمال الرائجة على مواقع التواصل الاجتماعي في التنبؤ بإدراك صورة الجسد لدى المراهقات.سنة النشر: 2024.العينة: 46 تلميذة.الموضوع: تتناول معايير جمال الوجه والجسم والشعر والبشرة، وتأثيرها في صورة الجسد.",
+      "جامعة عمار ثليجي، «مساهمة اتباع معايير الجمال الرائجة على مواقع التواصل الاجتماعي في التنبؤ بإدراك صورة الجسد لدى المراهقات»، ٢٠٢٤. شملت العينة ٤٦ تلميذة وتناولت معايير جمال الوجه والجسم والشعر والبشرة.",
       "https://dspace.lagh-univ.dz/items/11e5ecd4-36be-4862-a3dd-c24188cbe99c"
     ],
     [
-      "Fioravanti, G., Bocci Benucci, S., Ceragioli, G., et al. (2022). How the Exposure to Beauty Ideals on Social Networking Sites Influences Body Image: A Systematic Review of Experimental Studies. Adolescent Research Review, 7, 419–458.الباحثة الرئيسية: Giulia Fioravanti.سنة النشر: 2022.المجلة: Adolescent Research Review.عدد الدراسات المستعرضة: 43 دراسة تجريبية شملت 8637 مشاركاً.",
+      "Fioravanti, G., Bocci Benucci, S., Ceragioli, G., et al. (2022). How the Exposure to Beauty Ideals on Social Networking Sites Influences Body Image: A Systematic Review of Experimental Studies. Adolescent Research Review, 7, 419–458. شملت المراجعة ٤٣ دراسة تجريبية و٨٬٦٣٧ مشاركًا.",
       "https://doi.org/10.1007/s40894-022-00179-4"
     ]
   ],
@@ -119,8 +119,8 @@ window.MAG.references = {
       "https://mdedge.com/edermatologynews/article/140626/hair-nails/pink-tax-found-otc-minoxidil"
     ],
     [
-      "مجلة تايم. “Rogaine women hair loss men” (2017).",
-      "https://time.com/4811985/rogaine-women-hair-loss-men"
+      "مجلة تايم، A Popular Hair Loss Drug Costs 40% More for Women Than Men، ٢٠١٧",
+      "https://time.com/4811985/rogaine-women-hair-loss-men/"
     ],
     [
       "Dermatology Times. “The pink tax”، تصريح الدكتور جولز ليبوف.",
@@ -417,6 +417,10 @@ window.MAG.references = {
     [
       "IBM، أنواع أتمتة العمليات الروبوتية",
       "https://www.ibm.com/sa-ar/think/topics/rpa-types"
+    ],
+    [
+      "IBM، ما المقصود برؤية الكمبيوتر؟",
+      "https://www.ibm.com/sa-ar/think/topics/computer-vision"
     ]
   ],
   "travel": [
@@ -427,7 +431,7 @@ window.MAG.references = {
   ],
   "tech": [
     [
-      "الجزيرة نت: تقنيات تجديد البشرة.. هل تحقق وعودها؟",
+      "الجزيرة نت، تقنيات غير جراحية لنضارة البشرة وشدها، ٥ سبتمبر ٢٠٢٦",
       "https://www.aljazeera.net/health/2026/9/5/تقنيات-غير-جراحية-لنضارة-البشرة-وشدها"
     ]
   ],
@@ -487,7 +491,7 @@ window.MAG.references = {
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC9074892/"
     ],
     [
-      "دراسة دورية JAMA Network Open (2024) – المراجعة المنهجية والتحليل التلوي حول أثر بروتوكولات التعافي المعزز في تقليل مضاعفات ما بعد الجراحة ومدة الإقامة في المستشفى (Sauro et al., 2024): Enhanced Recovery After Surgery Guidelines and Hospital Length of Stay, Readmission, Complications, and Mortality: A Meta-Analysis of Randomized Clinical Trials",
+      "Sauro وآخرون، JAMA Network Open، ٢٠٢٤. مراجعة منهجية وتحليل تلوي لتجارب عشوائية حول أثر بروتوكولات التعافي المعزّز في الإقامة والمضاعفات والوفيات.",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195621/"
     ],
     [
@@ -504,14 +508,14 @@ window.MAG.references = {
     ],
     [
       "مراكز مكافحة الأمراض والوقاية منها (CDC) – إرشادات الوقاية من عدوى موضع الجراحة وعلامات الإنذار بعد العمليات: Surgical Site Infection (SSI) Basics",
-      "https://www.cdc.gov/surgical-site-infections/index.html"
+      "https://www.cdc.gov/surgical-site-infections/about/index.html"
     ],
     [
       "مراكز مكافحة الأمراض والوقاية منها (CDC) – الأعراض التحذيرية للجلطات الوريدية العميقة (DVT) والانسداد الرئوي (PE) بعد الجراحة: Deep Vein Thrombosis and Pulmonary Embolism | CDC Yellow Book",
       "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/deep-vein-thrombosis-and-pulmonary-embolism.html"
     ],
     [
-      "Sauro وآخرون، أثر مسارات التعافي المعزّز في الإقامة والمضاعفات، JAMA Network Open، ٢٠٢٤",
+      "النص الأصلي للمراجعة في JAMA Network Open، ٢٠٢٤. Enhanced Recovery After Surgery Guidelines and Hospital Length of Stay, Readmission, Complications, and Mortality.",
       "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2820097"
     ],
     [

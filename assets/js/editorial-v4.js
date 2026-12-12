@@ -34,9 +34,9 @@
  travel:[['المضاعفات','cosmetic-complications-studies']],tech:[['الميكرونيدلينغ','rf']],rf:[['التجميل غير الجراحي','non-surgery']],
  'pink-tax-beauty':[['الأسعار','beauty-bill']], 'cosmetic-complications-studies':[['المتابعة','postoperative-recovery']],
  'self-acceptance':[['تقبل الذات','self']],ageing:[['معايير الجمال','beauty']], 'social-pressure':[['اختيارًا شخصيًا','cosmetic-choice-or-conformity']],
- rimas:[['التعافي','postoperative-recovery']],beauty:[['معايير الجمال','beauty-one-template']],self:[['الجمال','self-acceptance']],
+ rimas:[['التعافي','postoperative-recovery']],beauty:[['معايير الجمال','beauty-one-template']],self:[['تغيير ملامحه','self-acceptance']],
  'dalia-reconstructive-surgery':[['الترميم','doctor-experience-impact']], 'cosmetic-choice-or-conformity':[['تجارب أشخاص','influencers']],
- 'beauty-one-template':[['معايير الجمال','stereotype']], 'hadeer-safe-cosmetic-decision':[['القرار','harm']]
+ 'beauty-one-template':[['معايير الجمال','stereotype']], 'hadeer-safe-cosmetic-decision':[['المضاعفات','harm']]
  };
  get('cosmetic-complications-studies').src[0][1]='https://pubmed.ncbi.nlm.nih.gov/37962261/';
  get('postoperative-recovery').title='ما بعد الجراحة التجميلية: التعافي يصنع الفارق والرحلة الحقيقية تبدأ خارج غرفة العمليات';
@@ -109,17 +109,17 @@
  };
  const travelLead='كشفت دراسة علمية نُشرت في يونيو ٢٠٢٦ بمجلة الأمراض المعدية الناشئة التابعة للمراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC)، عن مخاطر صحية مرتبطة بالسفر لإجراء عمليات التجميل، وذلك بعد مراجعة سجلات المضاعفات الصحية لدى أشخاص مقيمين في الولايات المتحدة خلال الفترة من ٢٠١٤ إلى ٢٠٢٤.';
  const external={
-  travel:['دراسة علمية'],ai:[,, 'الهيئة العامة للغذاء والدواء السعودية','eCosma','معالجة اللغة الطبيعية','أتمتة العمليات الروبوتية'],
+  travel:['دراسة علمية'],ai:[,, 'الهيئة العامة للغذاء والدواء السعودية','eCosma','معالجة اللغة الطبيعية','أتمتة العمليات الروبوتية','الرؤية الحاسوبية'],
   beauty:['موقع «الحدث»','مجلة ELLE العربية'],health:['وزارة الصحة','مركز اتصال الصحة (937)'],stats:['المسح العالمي'],reach:['REACH'],tech:['الجزيرة نت'],
   harm:['حقوق المرضى','937',,,,'القضاء المختص'],
-  offers:['جمانة الحازمي','إيمان أحمد','وزارة الصحة','حملتها الرقابية','مجمع عيادات عالم الطب','عيادات حُسن',,'الأجهزة الطبية'],
+  offers:['جمانة الحازمي','إيمان أحمد','وزارة الصحة','أعادت وزارة الصحة التذكير','مجمع عيادات عالم الطب','عيادات حُسن',,'الأجهزة الطبية'],
   influencers:['مها عبد الرحيم','رزان الحربي','دليل وزارة التجارة للإفصاح الإعلاني','موثوق','ضوابط وزارة الصحة','دراسة سعودية نُشرت في مجلة Cureus','عيادات ڤيتالي','عيادات حياة','رادار المؤثرين'],
   stereotype:[,'اضطرابات الأكل','منظمة الصحة العالمية','التان',,'الفيلر','أزهار محمد علالي','غادة عماد','منى هلال','هناء مسعد','سمية عبدالله'],
   'non-surgery':['المسح العالمي للجمعية الدولية لجراحة التجميل','صحيفة «عكاظ»','حقن البوتوكس','الفيلر','الموافقة المستنيرة'],
   patient:['دراسة سعودية مسحية مقطعية','كليفلاند كلينك','صحيفة "اليوم"','صحيفة "الاقتصادية"','صحيفة "عكاظ"','دراسة نوعية','دراسة تجريبية','قياس تجربة المرضى','رواد الأداء','FACE-Q','حقن الفيلر'],
   'postoperative-recovery':['التعافي المعزز بعد الجراحة',,'Journal of Reconstructive Microsurgery','Aesthetic Surgery Journal','الجمعية الأوروبية للتغذية السريرية والأيض','عدوى','الجلطات الوريدية العميقة','JAMA Network Open','التسكين متعدد الوسائط','الإحباط المؤقت','ضيق التنفس المفاجئ'],
   'beauty-bill':['صلاح بن فهد الشلهوب','صحيفة «الاقتصادية»','البنك المركزي السعودي','وزارة الصحة السعودية','عيادات وجن','عيادات كيوبيلا'],
-  'pink-tax-beauty':['نيويورك','المينوكسيديل','جامعة بنسلفانيا',,,,,'Salas','الاقتصادية',,'Kellogg','Chicago Booth','Gender Issues'],
+  'pink-tax-beauty':['نيويورك','المينوكسيديل','جامعة بنسلفانيا',,,,'Dhaval Bhanusali','الأمراض الجلدية السريرية والتجميلية','الاقتصادية','سارة موشاري',,,'جندر إشوز'],
   'self-acceptance':['دراسة نوعية سعودية','روى مسلم'],self:['الرضا عن النفس'],ageing:['منظمة الصحة العالمية'],'social-pressure':['المقارنات'],
   'cosmetic-choice-or-conformity':['مجلة Body Image'],'beauty-one-template':['صورة الفرد عن جسده','43 دراسة تجريبية'],
   'cosmetic-complications-studies':['Annals of Plastic Surgery','المركز الأمريكي لمكافحة الأمراض والوقاية منها (CDC)','نظام مزاولة المهن الصحية'],
@@ -157,11 +157,12 @@
  }
  function finish(root,body,a){
   const id=a.id, refs=M.references[id];
+  body.querySelector('.quiz-credit')?.remove();
   const source=(i,label)=>link(refs[i][1],label);
   const after=(text,html)=>[...body.querySelectorAll(':scope > p')].find(p=>p.textContent.includes(text))?.insertAdjacentHTML('afterend',html);
   const photo=(key,alt)=>'<figure class="inline-photo"><img src="assets/images/'+key+'" loading="lazy" decoding="async" alt="'+alt+'"><figcaption>صورة توضيحية</figcaption></figure>';
   if(id==='offers')checklist(body.querySelector('.action-grid'));
-  if(id==='influencers')body.querySelector('.survey-result').innerHTML='<figcaption>كيف أثّرت إعلانات الجرّاحين في القرار؟</figcaption><div><b dir="ltr">42.6%</b><span><strong>٢٤٢ من أصل ٥٦٨ امرأة في السعودية</strong>ذكرن أن إعلانات جرّاحي التجميل عن أعمالهم أثّرت في قرارهن أو تفكيرهن في إجراء جراحة تجميلية للوجه.</span></div><small>السؤال عن إعلانات الجرّاحين تحديدًا، ولا يقيس أثر المؤثرين وحدهم. '+source(5,'Taishan وآخرون، Cureus، ٢٠٢٤')+'</small>';
+  if(id==='influencers'&&body.querySelector('.survey-result'))body.querySelector('.survey-result').innerHTML='<figcaption>كيف أثّرت إعلانات الجرّاحين في القرار؟</figcaption><div><b dir="ltr">42.6%</b><span><strong>٢٤٢ من أصل ٥٦٨ امرأة في السعودية</strong>ذكرن أن إعلانات جرّاحي التجميل عن أعمالهم أثّرت في قرارهن أو تفكيرهن في إجراء جراحة تجميلية للوجه.</span></div><small>السؤال عن إعلانات الجرّاحين تحديدًا، ولا يقيس أثر المؤثرين وحدهم. '+source(5,'Taishan وآخرون، Cureus، ٢٠٢٤')+'</small>';
   if(id==='non-surgery'){
    after('17.3','<figure class="procedure-bars"><figcaption>الإجراءات التجميلية حول العالم في ٢٠٢٥</figcaption><div>جراحية <b>١٧٫٩ مليون</b></div><meter max="20" value="17.9">17.9</meter><div>غير جراحية <b>١٧٫٣ مليون</b></div><meter max="20" value="17.3">17.3</meter><small>تقديرات لعدد الإجراءات التي أجراها جرّاحو التجميل، وفق '+source(0,'المسح العالمي للجمعية الدولية لجراحة التجميل')+'.</small></figure>');
    after('الفواصل الزمنية',photo('harm-0.webp','استخدام جهاز الليزر على الجلد'))
@@ -175,7 +176,8 @@
    after('المسكنات الأفيونية',photo('report-cosmetic-complications.jpg','أدوات جراحية على غطاء معقّم'))
   }
   if(refs.length){
-   const entries=refs.filter(Boolean).map(([text,u,kind])=>'<li>'+(kind?'<strong>'+kind+'</strong> ':'')+escape(text)+(u?' '+link(u,kind==='مقابلة'?'نص المقابلة':kind==='فيديو'?'مشاهدة المقطع':'فتح المصدر'):'')+'</li>').join('');
+   const ordered=id==='ai'?[...refs.slice(2),...refs.slice(0,2)]:refs;
+   const entries=ordered.filter(Boolean).map(([text,u,kind])=>'<li>'+(kind?'<strong>'+kind+'</strong> ':'')+escape(text)+(u?' '+link(u,kind==='مقابلة'?'نص المقابلة':kind==='فيديو'?'مشاهدة المقطع':'فتح المصدر'):'')+'</li>').join('');
    body.insertAdjacentHTML('afterend','<section class="srcs bibliography" id="refs"><h2>المصادر والمراجع</h2><ol>'+entries+'</ol></section>')
   }
  }

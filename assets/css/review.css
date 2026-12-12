@@ -61,3 +61,12 @@ html .ticker{background:#382640;color:#fff}
  .top .brand{padding:2px 4px}
  .art .bibliography{padding:14px}
 }
+
+@media(min-width:681px){
+ .art .booking ol{grid-template-columns:repeat(4,minmax(0,1fr));padding:12px}
+ .art .booking li{flex-direction:column;align-items:center;text-align:center;padding:24px 6px;gap:12px}
+ .art .booking ol li::before{inset:51px 0 auto;width:100%;height:2px}
+ .art .booking ol li:first-child::before{right:50%;width:50%}
+ .art .booking ol li:last-child::before{width:50%}
+ .art .booking li::after{top:14px;inset-inline-start:calc(50% - 34px)}
+}
