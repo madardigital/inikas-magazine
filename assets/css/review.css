@@ -1,0 +1,63 @@
+/* Deep plum ink and the original mauve on warm paper. */
+:root:not([data-theme=dark]){--ink:#29202f;--mut:#584b60;--acc:#613d78;--plum:#47334f;--wash:#efe6f3;--paper:#fffaf7;--stroke:#876696}
+:root[data-theme=dark]{--wash:#413148;--paper:#30263a;--stroke:#c3a9d1}
+html body header.top{background:#50375f;color:white;border-bottom:3px solid #ab90b9}
+.top .brand{background:#fbf5ef;border-radius:14px;padding:3px 9px;flex-shrink:0}
+.top #nav a,.top .tools .ib,.top .tools .social-links a{color:#fff;background:transparent;border-color:#bba6c7}
+.top #nav a:is([aria-current],:hover),.top .tools a:hover,.top .tools .ib:hover{background:#f8edf9;color:#40284d}
+.top :focus-visible{outline:3px solid #fff;outline-offset:3px}
+html .ticker{background:#382640;color:#fff}
+.art .hdr h1,.art .art-body .sub,.art .bibliography h2,.page h1,.wrap h2.sec{color:var(--plum)}
+.art .art-body p,.art .art-body li{color:var(--ink)}
+.art .art-body a[href],.art .bibliography a[href]{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.art .art-body a:hover,.art .bibliography a:hover{text-decoration-thickness:2px;background:var(--wash)}
+.art .bibliography{padding:1.25rem;background:var(--paper);border-block-start:4px solid var(--stroke);color:var(--ink);font-size:1rem;line-height:1.9;border-radius:12px;margin-block:2rem}
+.art .bibliography ol{padding-inline-start:1.5rem;list-style:arabic-indic;margin:0}
+.art .bibliography li{color:var(--ink);overflow-wrap:anywhere;padding-block:.72em;border-bottom:1px solid var(--line);text-align:start;line-height:1.85}
+.art .bibliography li:last-child{border:none}
+.bibliography li::marker,.bibliography strong{color:var(--acc);font-weight:700}
+.bibliography strong{background:var(--wash);border-radius:6px;padding:0 .42em}
+.art .bibliography a[href]{display:inline-block;font-size:.94rem;margin-inline-start:.3em}
+.art .bibliography a:after{content:' ↗'}
+.art-body .dialogue-intro{border-inline-start:4px solid var(--stroke);padding-inline-start:1em;margin-bottom:1.6em}
+.art-body :is(.booking,.survey-result,.procedure-bars,.voices,.recovery-data,.inline-photo){display:block;margin:2em 0;background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid var(--line);padding:clamp(16px,4vw,32px);font:400 1em/1.75 var(--bf);text-align:start;color:var(--ink)}
+.art-body :is(.booking,.survey-result,.procedure-bars,.voices,.recovery-data) figcaption{font:700 1.35em/1.45 var(--hf);color:var(--plum);margin:0 0 1em;text-align:start}
+.art-body figure small{display:block;color:var(--mut);font-size:.88em;line-height:1.8;margin-top:1.2em}
+.art-body .inline-photo{padding:0;position:relative}
+.art-body .inline-photo img{width:100%;display:block;max-height:390px;object-fit:cover}
+.art-body .inline-photo figcaption{position:absolute;bottom:12px;right:12px;background:#382640ee;color:white;font-size:.82em;margin:0;border-radius:24px;padding:3px 14px}
+.art-body .booking{padding:0}
+.art-body .booking figcaption{margin:0;padding:22px;background:linear-gradient(115deg,#725381,#47334f);color:white;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.booking figcaption b{font:500 .72em var(--bf);border:1px solid #c8accd;border-radius:40px;padding:4px 14px}
+.art .booking ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;counter-reset:stage}
+.art .booking li{counter-increment:stage;position:relative;display:flex;align-items:center;gap:15px;margin:0;padding:25px 16px;text-align:start;line-height:1.65;font-size:.94em;isolation:isolate}
+.booking li::before{content:'';position:absolute;inset-inline-start:43px;inset-block:0;width:2px;background:var(--stroke);z-index:-1}
+.booking li:nth-child(-n+2)::before{top:50%}
+.booking li:nth-child(n+3)::before{bottom:50%}
+.booking li::after{content:counter(stage,arabic-indic);position:absolute;inset-inline-start:12px;top:calc(50% - 35px);background:#50375f;color:white;width:26px;text-align:center;border-radius:50%;font:bold 16px/26px var(--bf)}
+.booking svg{width:56px;flex:none;padding:12px;border-radius:50%;border:1px solid var(--stroke);background:var(--wash);fill:none;stroke:var(--acc);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.booking strong,.voices strong,.survey-result strong{color:var(--acc);display:block;font-size:1.08em}
+.survey-result>div,.voices>div,.recovery-data dl{display:flex;gap:1.25em;align-items:center}
+.survey-result b{display:block;color:white;background:#55365f;border-radius:50%;padding:.22em;min-width:3.55em;text-align:center;font-size:clamp(2rem,5vw,2.7rem);line-height:3.1em;outline:2px solid #ab90b9;outline-offset:4px;margin:7px}
+.art-body .procedure-bars div{display:flex;justify-content:space-between;line-height:2}
+.procedure-bars meter{width:100%;height:1em;appearance:none;display:block;margin:0 0 .65em;background:var(--wash);border:none;border-radius:1em}
+.procedure-bars meter::-webkit-meter-bar{background:var(--wash);border:0;height:100%}
+.procedure-bars meter::-webkit-meter-optimum-value{background:var(--stroke);border-radius:1em}
+.procedure-bars meter::-moz-meter-bar{background:var(--stroke)}
+.voices>div{align-items:stretch}
+.voices section{position:relative;flex:1;background:var(--wash);border-radius:20px 20px 0 20px;padding:1em}
+.voices section:last-child{border-radius:20px 20px 20px 0;background:#53395f;color:white}
+.voices section:last-child strong{color:#fff}
+.recovery-data dl{align-items:stretch;border-block:1px solid var(--line);padding-block:1em}
+.recovery-data dl div{flex:1;border-inline-start:4px solid var(--stroke);padding-inline-start:1em}
+.recovery-data dt{color:var(--acc);font-size:2em;font-weight:bold}
+.recovery-data dd{margin:0}
+@media(max-width:680px){
+ .art .booking ol{grid-template-columns:1fr}
+ .art .booking li{padding-block:18px}
+ .art .booking li:nth-child(2)::before{top:0}
+ .art .booking li:nth-child(3)::before{bottom:0}
+ .survey-result>div,.voices>div,.recovery-data dl{flex-direction:column}
+ .top .brand{padding:2px 4px}
+ .art .bibliography{padding:14px}
+}

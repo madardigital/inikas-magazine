@@ -19,47 +19,24 @@
  rf:'https://pubmed.ncbi.nlm.nih.gov/42430734/',fda:'https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication',
  social:'https://pubmed.ncbi.nlm.nih.gov/38864039/',rules:'https://www.moh.gov.sa/eServices/Licences/Documents/10.pdf'
  };
- const refs={
- 'harm':[['حقوق المريض في المؤسسات الصحية الخاصة','حقوق المريض'],['خدمات 937','937']],
- 'offers':[['صلاحية تسجيل الممارس الصحي','التسجيل المهني'],['ضوابط المحتوى الإعلاني','العروض الترويجية']],
- 'influencers':[['https://pubmed.ncbi.nlm.nih.gov/38864039/','تأثير منصات التواصل الاجتماعي']],
- };
  const inside={
+ 'doctor-experience-impact':[['جودة الإجراء','patient']], 'maram-alsulami-dialogue':[['معايير الجمال','stereotype']],
  harm:[['المضاعفات','cosmetic-complications-studies'],['المتابعة الطبية','postoperative-recovery']],
  offers:[['التكاليف الإضافية','beauty-bill'],['الإعلان','influencers']],
  stereotype:[['معايير الجمال','beauty-one-template'],['صورة الجسم','self']],
- influencers:[['فيلر الشفاه','hadeer-safe-cosmetic-decision'],['الإعلانات','offers']],
- 'beauty-bill':[['سلامته','harm'],['عيادات التجميل','offers']],
+ influencers:[['فيلر الشفاه','hadeer-safe-cosmetic-decision'],['الإعلان الإلكتروني','offers']],
+ 'beauty-bill':[['الاستشارة الطبية','harm'],['عيادات التجميل','offers']],
  'postoperative-recovery':[['المضاعفات','cosmetic-complications-studies'],['التعافي','rimas']],
- 'non-surgery':[['التجميل غير الجراحي','tech'],['المضاعفات','rf']],
- patient:[['التقييم','hadeer-safe-cosmetic-decision'],['الأسعار','beauty-bill']],
+ 'non-surgery':[['التجميل غير الجراحي','tech'],['العروض السعرية','offers']],
+ patient:[['الاستشارة الأولية','hadeer-safe-cosmetic-decision'],['فترة التعافي','postoperative-recovery']],
  health:[['سلامة الإجراءات','harm'],['الآثار الجانبية','cosmetic-complications-studies']],
- ai:[['مستحضرات التجميل','tech']],reach:[['التقنيات','tech']],stats:[['إجراءات التجميل','non-surgery']],
+ ai:[['المنتجات المغشوشة','stereotype']],reach:[['التقنيات','tech']],stats:[['إجراءات التجميل','non-surgery']],
  travel:[['المضاعفات','cosmetic-complications-studies']],tech:[['الميكرونيدلينغ','rf']],rf:[['التجميل غير الجراحي','non-surgery']],
  'pink-tax-beauty':[['الأسعار','beauty-bill']], 'cosmetic-complications-studies':[['المتابعة','postoperative-recovery']],
- 'self-acceptance':[['تقبل الذات','self']],ageing:[['معايير الجمال','beauty']], 'social-pressure':[['التجميل','cosmetic-choice-or-conformity']],
+ 'self-acceptance':[['تقبل الذات','self']],ageing:[['معايير الجمال','beauty']], 'social-pressure':[['اختيارًا شخصيًا','cosmetic-choice-or-conformity']],
  rimas:[['التعافي','postoperative-recovery']],beauty:[['معايير الجمال','beauty-one-template']],self:[['الجمال','self-acceptance']],
- 'dalia-reconstructive-surgery':[['الترميم','doctor-experience-impact']], 'cosmetic-choice-or-conformity':[['المؤثرين','influencers']],
+ 'dalia-reconstructive-surgery':[['الترميم','doctor-experience-impact']], 'cosmetic-choice-or-conformity':[['تجارب أشخاص','influencers']],
  'beauty-one-template':[['معايير الجمال','stereotype']], 'hadeer-safe-cosmetic-decision':[['القرار','harm']]
- };
- const ext={
- 'self-acceptance':[['Alwulaii','https://doi.org/10.3389/fpsyg.2026.1794123'],['صحيح مسلم','https://sunnah.com/muslim/45/42']],
- ageing:[['منظمة الصحة العالمية','https://www.who.int/ar/news-room/questions-and-answers/item/ageing-ageism']],
- stereotype:[['منظمة الصحة العالمية','https://www.who.int/news-room/questions-and-answers/item/radiation-the-known-health-effects-of-ultraviolet-radiation']],
- offers:[['وزارة الصحة',url.rules],['الهيئة السعودية للتخصصات الصحية',url.license]],
- harm:[['وزارة الصحة','https://www.moh.gov.sa/HealthAwareness/Rights/Pages/26.aspx'],['937','https://www.moh.gov.sa/937/Pages/default.aspx']],
- 'non-surgery':[['الجمعية الدولية لجراحة التجميل','https://www.isaps.org/discover/about-isaps/global-statistics/'],['صحيفة عكاظ','https://www.okaz.com.sa/investigation/na/2270992']],
- patient:[['كليفلاند كلينك','https://my.clevelandclinic.org/health/treatments/8312-botulinum-toxin-injections']],
- 'pink-tax-beauty':[['نيويورك','https://www1.nyc.gov/assets/dca/downloads/pdf/partners/Study-of-Gender-Pricing-in-NYC.pdf'],['جامعة بنسلفانيا','https://pennmedicine.org/news/news-releases/2017/june/retailers-charging-women-more-than-men-for-common-hair-loss-medication']],
- 'cosmetic-choice-or-conformity':[['Holland','https://pubmed.ncbi.nlm.nih.gov/26995158/']],
- 'beauty-one-template':[['جامعة عمار ثليجي','https://dspace.lagh-univ.dz/items/11e5ecd4-36be-4862-a3dd-c24188cbe99c'],['Fioravanti','https://doi.org/10.1007/s40894-022-00179-4']],
- ai:[['الهيئة العامة للغذاء والدواء السعودية','https://nabd.com/s/165207078-16ec0e']],tech:[['الجزيرة نت','https://www.aljazeera.net/health/2026/9/5/تقنيات-غير-جراحية-لنضارة-البشرة-وشدها']],health:[['وزارة الصحة',url.health],['مركز اتصال الصحة (937)','https://www.moh.gov.sa/937/Pages/default.aspx']],
- reach:[['مؤتمر',url.reach]],stats:[['المسح العالمي',url.stats]],travel:[['المراكز الأمريكية لمكافحة الأمراض والوقاية منها',url.travel]],
- rf:[['مجلة Dermatologic Surgery',url.rf],['إدارة الغذاء والدواء الأمريكية (FDA)',url.fda]],
- influencers:[['Taishan et al. (2024)',url.social],['المرفق رقم 10',url.rules]],
- 'beauty-bill':[['عيادات وجن','https://wajanclinic2.com/offers/'],['عيادات كيوبيلا','https://qbella.sa/ar/prices'],['البنك المركزي السعودي','https://rulebook.sama.gov.sa/ar/قواعد-تنظيم-شركات-الدفع-الآجل-bnpl-0']],
- 'cosmetic-complications-studies':[['Annals of Plastic Surgery','https://pubmed.ncbi.nlm.nih.gov/37962261/'],['المركز الأمريكي لمكافحة الأمراض والوقاية منها (CDC)',url.travel],['نظام مزاولة المهن الصحية','https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/f1de206c-eef4-4a76-904a-a9a700f2899a/1']],
- 'postoperative-recovery':[['ERAS','https://pmc.ncbi.nlm.nih.gov/articles/PMC9074892/'],['Sauro','https://pmc.ncbi.nlm.nih.gov/articles/PMC11195621/']]
  };
  get('cosmetic-complications-studies').src[0][1]='https://pubmed.ncbi.nlm.nih.gov/37962261/';
  get('postoperative-recovery').title='ما بعد الجراحة التجميلية: التعافي يصنع الفارق والرحلة الحقيقية تبدأ خارج غرفة العمليات';
@@ -70,40 +47,6 @@
   while(n=w.nextNode()){if(n.parentElement.closest('a,figure,button,script,style,h2,h3,.refs,.editorial-extras'))continue;const i=n.data.indexOf(phrase);if(i<0)continue;const span=document.createElement('span');span.innerHTML=link(dest,phrase);n.replaceWith(document.createTextNode(n.data.slice(0,i)),span.firstChild,document.createTextNode(n.data.slice(i+phrase.length)));return true}
   return false;
  }
- const sourceNames={
- 'https://www.nimh.nih.gov/health/publications/eating-disorders':'المعهد الوطني للصحة النفسية: اضطرابات الأكل',
- 'https://www.who.int/news-room/questions-and-answers/item/radiation-the-known-health-effects-of-ultraviolet-radiation':'منظمة الصحة العالمية: الآثار الصحية للأشعة فوق البنفسجية',
- 'https://www.fda.gov/radiation-emitting-products/tanning/tanning-products':'إدارة الغذاء والدواء الأمريكية: منتجات التسمير',
- 'https://sfda.gov.sa/ar/warnings':'الهيئة العامة للغذاء والدواء: تحذيرات السلامة',
- 'https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/dermal-fillers-soft-tissue-fillers':'إدارة الغذاء والدواء الأمريكية: الفيلر وحقن الأنسجة الرخوة',
- 'https://www.youtube.com/watch?v=M402GHXlCnM':'فيديو عيادات ڤيتالي: تجربة فيلر الشفاه',
- [url.fda]:'تحذير إدارة الغذاء والدواء الأمريكية',
- [url.rf]:'دراسة مضاعفات الميكرونيدلينغ بالترددات الراديوية',
- [url.health]:'وزارة الصحة: حملة الرقابة على عيادات التجميل'
- };
- function enhanceReferences(root){
-  // Replace source-only URL rows by linking the preceding descriptive title.
-  root.querySelectorAll('a[href]').forEach(a=>{
-   const u=a.getAttribute('href');if(!/^https?:/.test(u))return;
-   if(!/^https?:\/\//.test(a.textContent.trim()))return;
-   const p=a.parentElement, prev=p.previousElementSibling;
-   const duplicate=Array.from(p.querySelectorAll('a')).find(x=>x!==a&&x.getAttribute('href')===u&&!/^https?:/.test(x.textContent.trim()));
-   if(duplicate){const br=a.previousElementSibling;if(br&&br.tagName==='BR')br.remove();a.remove();return;}
-   if(p.tagName==='LI'&&p.querySelectorAll('a').length===1){const label=p.textContent.replace(a.textContent,'').trim().replace(/^\[[٠-٩0-9]+\]\s*/, '');if(label.length>5){p.innerHTML=link(u,label);return}}
-   if(p.tagName==='LI'&&p.querySelector('strong')){const title=p.querySelector('strong');title.innerHTML=link(u,title.textContent);a.remove();return}
-   if(p.textContent.trim().startsWith('رابط الدراسة:')&&prev&&prev.tagName==='P'){prev.innerHTML=link(u,prev.textContent);p.remove();return}
-   if(p.textContent.trim()===a.textContent.trim()&&prev&&/^(P|LI)$/.test(prev.tagName)&&!prev.querySelector('a')&&prev.textContent.trim().length>5){
-    const label=prev.textContent.trim();prev.innerHTML=link(u,label);p.remove();
-   }else if(prev&&prev.querySelector('a[href="'+CSS.escape(u)+'"]')){p.remove()}
-   else {a.textContent=sourceNames[u]||'المصدر: '+new URL(u).hostname.replace(/^www\./,'');}
-  });
-  root.querySelectorAll('p').forEach(p=>{if(p.childElementCount)return;let t=p.textContent.trim();if(!/^https?:\/\/\S+$/.test(t))return;const prev=p.previousElementSibling;if(prev&&prev.tagName==='P'&&!prev.querySelector('a')){prev.innerHTML=link(t,prev.textContent.trim());p.remove()}else p.innerHTML=link(t,sourceNames[t]||'المصدر: '+new URL(t).hostname)});
- }
- const interviewDocs={
- offers:[['جمانة الحازمي — تجربة الاستفادة من عرض تجميلي','https://docs.google.com/document/d/104Wr644VTPW4Xu9zVDzyrnWobPrhkREDewjBzLr43DE/edit'],['إيمان أحمد — مقابلة موظفة الاستقبال','https://docs.google.com/document/d/17SzkYCowkkiyCHkzjcVvjT_q1rFxWX-X/edit']],
- influencers:[['مها عبد الرحيم — مقابلة مختصة التسويق الرقمي','https://docs.google.com/document/d/1P0Ie5qnWXqVCyUr5zTcwJRmFGy4VWSp8/edit'],['رزان الحربي — توثيق التجربة الشخصية','https://drive.google.com/file/d/1rbl7h2iBMNw5Z7urvmvrELNob68c-EKB/view']],
- stereotype:[['ملف توثيق مقابلات تحقيق الصورة النمطية','https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view']]
- };
  const qs=[
  ['قدم المؤثر تجربته بعد حصوله على جلسة مجانية مقابل النشر. ما التصنيف؟',['تجربة مستقلة','تعاون إعلاني','لا يمكن أن تكون إعلانًا'],1,'الخدمة المجانية مقابل النشر علاقة تجارية ينبغي الإفصاح عنها.'],
  ['ينشر شخص مراجعة دون مقابل أو اتفاق مسبق. ما الأقرب؟',['تجربة شخصية','إعلان مدفوع مؤكد','دليل طبي على فعالية الإجراء'],0,'غياب الاتفاق والمقابل يجعلها أقرب إلى تجربة شخصية، وليست دليلًا طبيًا.'],
@@ -160,36 +103,94 @@
   msg.addEventListener('input',()=>{counter.textContent=msg.value.length+' / 1000';status.textContent='';msg.setCustomValidity('')});
   form.addEventListener('submit',e=>{e.preventDefault();const text=msg.value.trim();if(!text){msg.setCustomValidity('اكتب مشاركتك أولًا.');msg.reportValidity();return}const kind=form.querySelector('input[name="kind"]:checked').value,name=form.querySelector('[name="displayName"]').value.trim();const subject=kind+' على مادة انعكاس: '+a.title;const content=(name?'الاسم: '+name+'\n':'')+'نوع المشاركة: '+kind+'\nالمادة: '+a.title+'\nhttps://madardigital.github.io/inikas-magazine/#/a/'+a.id+'\n\n'+text;status.textContent='سيفتح تطبيق البريد لإتمام الإرسال. إذا لم يفتح، راسلنا على info.inekaasaesthetic@yahoo.com.';location.href='mailto:info.inekaasaesthetic@yahoo.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(content);});
  }
- function mergeInterviewSources(body,a){const docs=interviewDocs[a.id];if(!docs)return;
-  const heading=[...body.querySelectorAll('h2')].find(h=>/^(?:المصادر|المراجع)(?:[\s:：]|$)/.test(h.textContent.trim()));if(!heading)return;
-  if(a.id==='offers'){const next=heading.parentElement.querySelectorAll('p.ref');docs.forEach((r,i)=>{if(next[i])next[i].innerHTML=link(r[1],r[0])});}
-  else if(a.id==='influencers'){let p=heading.nextElementSibling;if(p&&p.textContent.includes('المقابلتان')){p.innerHTML='1. '+docs.map((r,i)=>link(r[1],r[0])).join(' · ');}}
-  else {heading.textContent='المصادر والمراجع';let list=heading.nextElementSibling;if(list&&list.tagName==='OL')list.insertAdjacentHTML('afterbegin',docs.map(r=>'<li>'+link(r[1],r[0])+'</li>').join(''));}
+ const intro={
+ 'doctor-experience-impact':'كيف يقيّم الطبيب جودة الإجراء التجميلي؟ يعود الدكتور محمد الأيوبي، استشاري الأمراض الجلدية والتجميلية، إلى بدايات اهتمامه بالتجميل وتأسيس عياداته. ويتحدث عن تغيّر التقنيات خلال مسيرته، وحالة تركت أثرًا فيه، وما ينصح به من يفكر في إجراء تجميلي.',
+ 'maram-alsulami-dialogue':'أين تنتهي الرغبة الشخصية في تغيير المظهر ويبدأ ضغط الآخرين؟ تناقش مرام السلمي، أخصائية اجتماعية أولى، أثر معايير الجمال وتعليقات المحيطين في نظرة الإنسان إلى نفسه، والدوافع النفسية والاجتماعية وراء الإقبال على التجميل، وكيف يميّز الفرد بين قناعته وتوقعات الآخرين.'
+ };
+ const travelLead='كشفت دراسة علمية نُشرت في يونيو ٢٠٢٦ بمجلة الأمراض المعدية الناشئة التابعة للمراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC)، عن مخاطر صحية مرتبطة بالسفر لإجراء عمليات التجميل، وذلك بعد مراجعة سجلات المضاعفات الصحية لدى أشخاص مقيمين في الولايات المتحدة خلال الفترة من ٢٠١٤ إلى ٢٠٢٤.';
+ const external={
+  travel:['دراسة علمية'],ai:[,, 'الهيئة العامة للغذاء والدواء السعودية','eCosma','معالجة اللغة الطبيعية','أتمتة العمليات الروبوتية'],
+  beauty:['موقع «الحدث»','مجلة ELLE العربية'],health:['وزارة الصحة','مركز اتصال الصحة (937)'],stats:['المسح العالمي'],reach:['REACH'],tech:['الجزيرة نت'],
+  harm:['حقوق المرضى','937',,,,'القضاء المختص'],
+  offers:['جمانة الحازمي','إيمان أحمد','وزارة الصحة','حملتها الرقابية','مجمع عيادات عالم الطب','عيادات حُسن',,'الأجهزة الطبية'],
+  influencers:['مها عبد الرحيم','رزان الحربي','دليل وزارة التجارة للإفصاح الإعلاني','موثوق','ضوابط وزارة الصحة','دراسة سعودية نُشرت في مجلة Cureus','عيادات ڤيتالي','عيادات حياة','رادار المؤثرين'],
+  stereotype:[,'اضطرابات الأكل','منظمة الصحة العالمية','التان',,'الفيلر','أزهار محمد علالي','غادة عماد','منى هلال','هناء مسعد','سمية عبدالله'],
+  'non-surgery':['المسح العالمي للجمعية الدولية لجراحة التجميل','صحيفة «عكاظ»','حقن البوتوكس','الفيلر','الموافقة المستنيرة'],
+  patient:['دراسة سعودية مسحية مقطعية','كليفلاند كلينك','صحيفة "اليوم"','صحيفة "الاقتصادية"','صحيفة "عكاظ"','دراسة نوعية','دراسة تجريبية','قياس تجربة المرضى','رواد الأداء','FACE-Q','حقن الفيلر'],
+  'postoperative-recovery':['التعافي المعزز بعد الجراحة',,'Journal of Reconstructive Microsurgery','Aesthetic Surgery Journal','الجمعية الأوروبية للتغذية السريرية والأيض','عدوى','الجلطات الوريدية العميقة','JAMA Network Open','التسكين متعدد الوسائط','الإحباط المؤقت','ضيق التنفس المفاجئ'],
+  'beauty-bill':['صلاح بن فهد الشلهوب','صحيفة «الاقتصادية»','البنك المركزي السعودي','وزارة الصحة السعودية','عيادات وجن','عيادات كيوبيلا'],
+  'pink-tax-beauty':['نيويورك','المينوكسيديل','جامعة بنسلفانيا',,,,,'Salas','الاقتصادية',,'Kellogg','Chicago Booth','Gender Issues'],
+  'self-acceptance':['دراسة نوعية سعودية','روى مسلم'],self:['الرضا عن النفس'],ageing:['منظمة الصحة العالمية'],'social-pressure':['المقارنات'],
+  'cosmetic-choice-or-conformity':['مجلة Body Image'],'beauty-one-template':['صورة الفرد عن جسده','43 دراسة تجريبية'],
+  'cosmetic-complications-studies':['Annals of Plastic Surgery','المركز الأمريكي لمكافحة الأمراض والوقاية منها (CDC)','نظام مزاولة المهن الصحية'],
+  rf:['إدارة الغذاء والدواء الأمريكية (FDA)','مجلة Dermatologic Surgery','الأكاديمية الأمريكية للأمراض الجلدية'],
+  'dalia-reconstructive-surgery':['الندوب العميقة'],rimas:['الندبة'],'hadeer-safe-cosmetic-decision':['الفيلر']
+ };
+ // Keep the supplied manuscripts intact. Remove their source blocks before linking prose.
+ for(const a of M.articles){
+  const box=document.createElement('template');
+  box.innerHTML=a.bodyHtml||'';
+  const content=box.content;
+  const cut=content.querySelector('.refs')||[...content.querySelectorAll('h2')].find(h=>/^المصادر|^المراجع/.test(h.textContent.trim()));
+  if(cut){while(cut.nextSibling)cut.nextSibling.remove();cut.remove()}
+  if(a.id==='travel'){content.querySelector('p').textContent=travelLead;a.excerpt=travelLead}
+  if(intro[a.id]){
+   const p=document.createElement('p');p.className='dialogue-intro';p.textContent=intro[a.id];content.prepend(p);a.excerpt=p.textContent
+  }
+  if(a.id==='influencers'){
+   const bar=[...content.querySelectorAll('p')].find(p=>p.textContent.includes('█'));
+   if(bar){bar.previousElementSibling.remove();bar.nextElementSibling.remove();bar.replaceWith(document.createElement('figure'));content.querySelector('figure').className='survey-result'}
+  }
+  if(a.bodyHtml){a.bodyHtml=box.innerHTML;a.searchText=content.textContent}
+  a.src=null;
  }
+ function prepare(body,a){
+  const refs=M.references[a.id];
+  (external[a.id]||[]).forEach((term,i)=>{if(term&&refs[i]?.[1])insertText(body,term,refs[i][1])});
+ }
+ function checklist(grid){
+  const icons=['M5 3h14v18H5z M8 8h8 M8 12h8 M8 16h5','M3 5h18v16H3z M7 2v6 M17 2v6 M3 10h18 M8 15l3 3 5-5','M5 2h14v20H5z M8 5h8v4H8z M9 13h.1m3 0h.1m3 0h.1 M9 17h.1m3 0h.1m3 0h.1','M12 2l9 4v6q0 6-9 10-9-4-9-10V6z M8 12l3 3 5-6'];
+  const titles=['نطاق العرض','عدد الجلسات','الفاتورة النهائية','الممارس والسلامة'];
+  const rows=[...grid.querySelectorAll('span')].map((p,i)=>'<li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[i]+'"/></svg><div><strong>'+titles[i]+'</strong><span>'+escape(p.textContent)+'</span></div></li>').join('');
+  grid.previousElementSibling.remove();
+  grid.outerHTML='<figure class="booking"><figcaption>قبل حجز العرض <b>٤ أسئلة للعيادة</b></figcaption><ol>'+rows+'</ol></figure>'
+ }
+ function finish(root,body,a){
+  const id=a.id, refs=M.references[id];
+  const source=(i,label)=>link(refs[i][1],label);
+  const after=(text,html)=>[...body.querySelectorAll(':scope > p')].find(p=>p.textContent.includes(text))?.insertAdjacentHTML('afterend',html);
+  const photo=(key,alt)=>'<figure class="inline-photo"><img src="assets/images/'+key+'" loading="lazy" decoding="async" alt="'+alt+'"><figcaption>صورة توضيحية</figcaption></figure>';
+  if(id==='offers')checklist(body.querySelector('.action-grid'));
+  if(id==='influencers')body.querySelector('.survey-result').innerHTML='<figcaption>كيف أثّرت إعلانات الجرّاحين في القرار؟</figcaption><div><b dir="ltr">42.6%</b><span><strong>٢٤٢ من أصل ٥٦٨ امرأة في السعودية</strong>ذكرن أن إعلانات جرّاحي التجميل عن أعمالهم أثّرت في قرارهن أو تفكيرهن في إجراء جراحة تجميلية للوجه.</span></div><small>السؤال عن إعلانات الجرّاحين تحديدًا، ولا يقيس أثر المؤثرين وحدهم. '+source(5,'Taishan وآخرون، Cureus، ٢٠٢٤')+'</small>';
+  if(id==='non-surgery'){
+   after('17.3','<figure class="procedure-bars"><figcaption>الإجراءات التجميلية حول العالم في ٢٠٢٥</figcaption><div>جراحية <b>١٧٫٩ مليون</b></div><meter max="20" value="17.9">17.9</meter><div>غير جراحية <b>١٧٫٣ مليون</b></div><meter max="20" value="17.3">17.3</meter><small>تقديرات لعدد الإجراءات التي أجراها جرّاحو التجميل، وفق '+source(0,'المسح العالمي للجمعية الدولية لجراحة التجميل')+'.</small></figure>');
+   after('الفواصل الزمنية',photo('harm-0.webp','استخدام جهاز الليزر على الجلد'))
+  }
+  if(id==='patient'){
+   after('1171','<figure class="voices"><figcaption>ماذا يقيس سؤال الرضا؟</figcaption><div><section><strong>تجربة الخدمة</strong>هل فهمت التعليمات؟ وهل استطعت التواصل مع الطبيب عند الحاجة؟</section><section><strong>نتيجة الإجراء</strong>بعد أن اتضحت النتيجة، كيف وجدتها مقارنة بما توقعته؟</section></div><small>سؤالان توضيحيان من مضمون التقرير. شملت '+source(0,'الدراسة السعودية (٢٠٢٤)')+' ١٬١٧١ مشاركًا خضعوا لإجراءات غير جراحية للوجه.</small></figure>');
+   after('محمد نايف الصبحي',photo('interview-rimas.jpg','مراجعة تناقش مع الطبيبة تفاصيل الرعاية'))
+  }
+  if(id==='postoperative-recovery'){
+   after('74 تجربة','<figure class="recovery-data"><figcaption>ماذا تغيّر مع مسارات التعافي المعزّز؟</figcaption><dl><div><dt>٢٧٪</dt><dd>انخفاض نسبي في خطر المضاعفات خلال ٣٠ يومًا</dd></div><div><dt>١٫٨٨ يوم</dt><dd>متوسط النقص في مدة الإقامة بالمستشفى</dd></div></dl><small>مقارنة بالرعاية المعتادة. شملت المراجعة تخصصات جراحية متعددة، وتختلف النتائج بحسب العملية. '+source(7,'Sauro وآخرون، JAMA Network Open، ٢٠٢٤')+'</small></figure>');
+   after('المسكنات الأفيونية',photo('report-cosmetic-complications.jpg','أدوات جراحية على غطاء معقّم'))
+  }
+  if(refs.length){
+   const entries=refs.filter(Boolean).map(([text,u,kind])=>'<li>'+(kind?'<strong>'+kind+'</strong> ':'')+escape(text)+(u?' '+link(u,kind==='مقابلة'?'نص المقابلة':kind==='فيديو'?'مشاهدة المقطع':'فتح المصدر'):'')+'</li>').join('');
+   body.insertAdjacentHTML('afterend','<section class="srcs bibliography" id="refs"><h2>المصادر والمراجع</h2><ol>'+entries+'</ol></section>')
+  }
+ }
+
  function chart(title,rows,note){const max=Math.max(...rows.map(r=>r[1]));return '<figure class="interactive-box editorial-chart"><figcaption><h2>'+title+'</h2></figcaption>'+rows.map(r=>'<div class="bar-row"><span>'+r[0]+'</span><div class="bar-track"><i style="width:'+(r[1]/max*100)+'%"></i></div><strong>'+r[1].toLocaleString('en-US')+'</strong></div>').join('')+'<p class="chart-note">'+note+'</p></figure>';}
  function media(id,label,src,poster){return '<figure class="interactive-box inline-media"><figcaption><h2>'+label+'</h2></figcaption><video controls playsinline preload="metadata" poster="'+poster+'"><source src="'+src+'" type="video/mp4"></video><p>'+link('#/a/'+id,'الحوار الكامل: '+get(id).title)+'</p></figure>';}
  M.enhanceArticle=(root,a)=>{
   const body=root.querySelector('.art-body');if(!body)return;
-  // fix generic source destinations
-  if(a.id==='rf'){body.querySelectorAll('a').forEach(x=>{const old=x.getAttribute('href')||'';if(old.endsWith('/safety-communications'))x.setAttribute('href',url.fda);if(old==='https://pubmed.ncbi.nlm.nih.gov/')x.setAttribute('href',url.rf);if(old==='https://www.aad.org/')x.setAttribute('href','https://www.aad.org/news/statement-on-fda-rf-microneedling-risks');});}
-  enhanceReferences(body);
-  const replacement={'https://doi.org/10.1016/j.bodyim.2016.02.008':'https://pubmed.ncbi.nlm.nih.gov/26995158/','https://jamanetwork.com/journals/jamadermatology/fullarticle/2629702':'https://pubmed.ncbi.nlm.nih.gov/28593214/','https://www.moj.gov.sa/Documents/MedicalJudiciaryFAQ.pdf':'https://moj.gov.sa/Documents/MedicalJudiciaryFAQ.pdf#page=1','https://sfda.gov.sa/ar/medical-equipment-list':'https://www.sfda.gov.sa/ar/medical-equipment-list','https://sfda.gov.sa/ar/warnings':'https://oldsfda.sfda.gov.sa/ar/warnings/1310','https://gh.bmj.com/content/3/2/e000694':'https://pubmed.ncbi.nlm.nih.gov/29662696/'};
-  body.querySelectorAll('a').forEach(x=>{let u=x.getAttribute('href');if(replacement[u])x.href=replacement[u]});
-
-  (ext[a.id]||[]).forEach(r=>insertText(body,r[0],r[1]));
+  prepare(body,a);
   (inside[a.id]||[]).forEach(r=>insertText(body,r[0],'#/a/'+r[1]));
-  if(a.id==='beauty'){body.querySelectorAll('p,li').forEach(p=>{if(p.childElementCount)return;const t=p.textContent;if(t.includes('موقع «الحدث»'))p.innerHTML=link('https://www.alhadath.net/maghreb/2023/02/14/هل-تعرف-أن-السمنة-تعد-مقياسا-لجمال-المرأة-في-هذا-البلد؟',t);if(t.includes('ELLE العربية'))p.innerHTML=link('https://ellearabia.com/كيف-تطورت-موضة-الحواجب-عبر-الزمن-حقائق',t)});}
-  if(a.id==='health'){const list=body.querySelector('ul');if(list)list.innerHTML='<li>'+link(url.health,'وزارة الصحة: حملة رقابية على عيادات التجميل')+'</li>';}
-  if(a.id==='ai'){const list=body.querySelector('ul');if(list)list.innerHTML='<li>'+link('https://nabd.com/s/165207078-16ec0e','الهيئة العامة للغذاء والدواء عبر نبض: التحول الرقمي في سلامة الأدوية ومستحضرات التجميل')+'</li><li>'+link('https://ashjan-fn.com/الغذاء-والدواء-تقود-التحول-الرقمي-في/','صحيفة أشجان: الغذاء والدواء تقود التحول الرقمي في تنظيم سلامة الأدوية ومستحضرات التجميل')+'</li>';}
-  if(a.id==='tech')body.insertAdjacentHTML('beforeend','<p>'+link('https://www.aljazeera.net/health/2026/9/5/تقنيات-غير-جراحية-لنضارة-البشرة-وشدها','الجزيرة نت: تقنيات تجديد البشرة.. هل تحقق وعودها؟')+'</p>');
-  if(a.id==='influencers'){body.querySelectorAll('p').forEach(p=>{let text=p.textContent;if(text.includes('وزارة التجارة السعودية. دليل الإفصاح'))p.innerHTML=link('https://mc.gov.sa/ar/guides/MerchantGuide/Documents/MCIDoc.pdf#page=8',text);if(text.includes('الهيئة العامة لتنظيم الإعلام. ترخيص'))p.innerHTML=link('https://gmedia.gov.sa/ar/services/licensing-for-providing-advertising-content-through-social-media-platforms-trusted',text);if(text.includes('المرفق رقم 10: ضوابط'))p.innerHTML=link(url.rules,text);if(text.includes('Taishan et al. (2024)'))p.innerHTML=link(url.social,text);});}
-  if(a.id==='reach'){const list=body.querySelector('ul');if(list)list.innerHTML='<li>'+link(url.reach,'الموقع الرسمي لمؤتمر REACH 2026')+'</li><li>'+link('https://sabq.org/article/ekTGJ90','صحيفة سبق: استضافة جدة لمؤتمر ريتش')+'</li><li>'+link('https://alraynews.net/6759573.htm','صحيفة الرأي: نجاح المؤتمر ومشاركة أكثر من 1000 متخصص')+'</li>';}
-  if(['stats','travel'].includes(a.id))body.insertAdjacentHTML('beforeend','<p class="source-note">'+link(url[a.id],a.id==='stats'?'الجمعية السعودية لجراحة التجميل: نتائج المسح':'CDC: دراسة مضاعفات السياحة التجميلية')+'</p>');
   let extra='';
   function inlineAfter(phrase,html){let p=Array.from(body.querySelectorAll('p,h2')).find(x=>x.textContent.includes(phrase)&&!x.closest('.refs'));if(p)p.insertAdjacentHTML('afterend',html);else body.insertAdjacentHTML('beforeend',html)}
   if(a.id==='offers')inlineAfter('جمانة الحازمي','<aside class="interactive-box source-excerpt"><h2>جمانة الحازمي</h2><blockquote>«لم تكن تفاصيل الخدمة والتكلفة النهائية واضحة قبل الحجز».</blockquote></aside>');
   if(a.id==='influencers')inlineAfter('مها عبد الرحيم','<aside class="interactive-box source-excerpt"><h2>مها عبد الرحيم — مختصة تسويق رقمي</h2><blockquote>«المتابع يقدر يميز من خلال بعض العلامات، مثل وجود عبارة إعلان أو تعاون إعلاني أو توضيح أن المحتوى برعاية عيادة معينة».</blockquote></aside>');
-  mergeInterviewSources(body,a);
+
   if(['harm','offers','health','hadeer-safe-cosmetic-decision','postoperative-recovery','non-surgery','rf','influencers'].includes(a.id)){
    const phrases=['ترخيص الممارس الصحي','ترخيص الممارس','مؤهلات الطبيب وترخيصه','التأكد من الترخيص','مؤهلات الممارس الصحي','الممارس المؤهل'];
    let placed=phrases.some(v=>insertText(body,v,url.license));if(!placed){const p=[...body.querySelectorAll('p')].find(x=>/طبيب|ممارس|عيادة/.test(x.textContent)&&!x.closest('.refs'));if(p)p.insertAdjacentHTML('afterend','<p>ويمكن للقارئ الرجوع إلى '+link(url.license,'خدمة التحقق من صلاحية تسجيل الممارس الصحي')+' لدى الهيئة السعودية للتخصصات الصحية.</p>');}
@@ -199,8 +200,9 @@
   if(a.id==='cosmetic-complications-studies')inlineAfter('لا تمثل هذه الأرقام','<figure class="interactive-box editorial-chart"><h2>ماذا رصدت الدراسات؟</h2><div class="stat-pair"><div><strong>589</strong><p>حالة مضاعفات في مراجعة 44 دراسة (2023)</p>'+link('https://pubmed.ncbi.nlm.nih.gov/37962261/','المراجعة العلمية')+'</div><div><strong>145</strong><p>مريضًا في استشارات CDC (2014–2024)</p>'+link(url.travel,'دراسة CDC')+'</div></div><p class="chart-note">عينتان مستقلتان لا تصلحان للمقارنة المباشرة أو لحساب نسبة حدوث المضاعفات.</p></figure>');
   // full relevant dialogue embedded alongside the written material; no fabricated excerpts.
   if(a.id==='stereotype')inlineAfter('معايير الجمال',media('maram-alsulami-dialogue','استمع إلى بداية حوار الأخصائية الاجتماعية','assets/media/maram-opening.mp4','assets/images/dialogue-maram.jpg'));
-  if(a.id==='dalia-reconstructive-surgery'||a.id==='harm')inlineAfter(a.id==='harm'?'المضاعفات':'الترميم',media('doctor-experience-impact','شاهد بداية الحوار مع الدكتور محمد الأيوبي','assets/media/rawan-opening.mp4','assets/images/dialogue-rawan.jpg'));
+  if(a.id==='dalia-reconstructive-surgery')inlineAfter('الترميم',media('doctor-experience-impact','شاهد بداية الحوار مع الدكتور محمد الأيوبي','assets/media/rawan-opening.mp4','assets/images/dialogue-rawan.jpg'));
   if(extra)body.insertAdjacentHTML('beforeend','<div class="editorial-extras">'+extra+'</div>');
+  finish(root,body,a);
   const rel=root.querySelector('.related');if(rel){rel.insertAdjacentHTML('beforebegin',readerHTML(a));initReader(root,a)}
   M.initQuiz(root);
   // Topic tags let users navigate without duplicate publishing.
