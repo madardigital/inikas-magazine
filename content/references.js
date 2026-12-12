@@ -42,7 +42,7 @@ window.MAG.references = {
       "https://www.aleqt.com/2024/05/25/article_2729221.html"
     ],
     [
-      "صحيفة الاقتصادية، تقرير «تسهيل لـ الاقتصادية: لدينا رخصة اشتر الآن وادفع لاحقًا وندرس إطلاقها»، يتضمن تصريح محمد جلال، العضو المنتدب لشركة تسهيل، أكتوبر 2026.",
+      "الاقتصادية، تصريح محمد جلال عن خدمة الدفع الآجل، أكتوبر ٢٠٢٦",
       "https://www.aleqt.com/الشركات/تسهيل-ل-الاقتصادية-لدينا-رخصة-اشتر-الآن-وادفع-لاحقا-وندرس-إطلاقها-15110"
     ],
     [
@@ -62,14 +62,14 @@ window.MAG.references = {
       "https://qbella.sa/ar/prices"
     ],
     [
-      "الدكتورة رانيا عشم الله، استشارية الأمراض الجلدية والطب التجميلي والليزر بمستشفى الدكتور سليمان فقيه، تصريح خاص للتقرير، مقابلة شخصية، المدينة المنورة، (3/11/2026).",
+      "د. رانيا عشم الله، استشارية الجلدية والتجميل والليزر، ٣ نوفمبر ٢٠٢٦",
       "",
       "مقابلة"
     ]
   ],
   "self-acceptance": [
     [
-      "Alwulaii, A. N., & Alasiri, A. M. (2026). Body image and self-esteem under social beauty norms: A qualitative study of the experiences of men and women in Saudi Arabia. Frontiers in Psychology, 17, Article 1794123.",
+      "Alwulaii وAlasiri، صورة الجسد وتقدير الذات، Frontiers in Psychology، ٢٠٢٦",
       "https://doi.org/10.3389/fpsyg.2026.1794123"
     ],
     [
@@ -93,11 +93,11 @@ window.MAG.references = {
   ],
   "beauty-one-template": [
     [
-      "جامعة عمار ثليجي، «مساهمة اتباع معايير الجمال الرائجة على مواقع التواصل الاجتماعي في التنبؤ بإدراك صورة الجسد لدى المراهقات»، ٢٠٢٤. شملت العينة ٤٦ تلميذة وتناولت معايير جمال الوجه والجسم والشعر والبشرة.",
+      "جامعة عمار ثليجي، معايير الجمال وصورة الجسد لدى المراهقات، ٢٠٢٤",
       "https://dspace.lagh-univ.dz/items/11e5ecd4-36be-4862-a3dd-c24188cbe99c"
     ],
     [
-      "Fioravanti, G., Bocci Benucci, S., Ceragioli, G., et al. (2022). How the Exposure to Beauty Ideals on Social Networking Sites Influences Body Image: A Systematic Review of Experimental Studies. Adolescent Research Review, 7, 419–458. شملت المراجعة ٤٣ دراسة تجريبية و٨٬٦٣٧ مشاركًا.",
+      "Fioravanti وآخرون، أثر صور الجمال المثالي في صورة الجسد، Adolescent Research Review، ٢٠٢٢",
       "https://doi.org/10.1007/s40894-022-00179-4"
     ]
   ],
@@ -131,7 +131,7 @@ window.MAG.references = {
       "https://modernaesthetics.com/topics/skincare/its-time-to-re-evaluate-gender-specific-pricing/35109/"
     ],
     [
-      "Salas, Jesse وآخرون (2025). “Gender Bias in Topical Minoxidil Labeling and Pricing”. مجلة Journal of Clinical and Aesthetic Dermatology.",
+      "Salas وآخرون، التحيّز في تسعير المينوكسيديل الموضعي وبيانات العبوة، ٢٠٢٥",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12007657"
     ],
     [
@@ -139,7 +139,7 @@ window.MAG.references = {
       "https://www.aleqt.com/الأخبار/العروض-عنصر-جذب-هل-دخل-قطاع-التجميل-في-السعودية-حرب-أسعار-8658"
     ],
     [
-      "Moshary, Sarah وTuchman, Anna وBhatia, Natasha (2023). “Gender-Based Pricing in Consumer Packaged Goods: A Pink Tax?”. مجلة Marketing Science.",
+      "Moshary وآخرون، التسعير بحسب الجنس في السلع الاستهلاكية، Marketing Science، ٢٠٢٣",
       "https://papers.ssrn.com/abstract=3882214"
     ],
     [
@@ -157,7 +157,7 @@ window.MAG.references = {
   ],
   "self": [
     [
-      "Alwulaii, A. N., & Alasiri, A. M. (2026). Body image and self-esteem under social beauty norms: A qualitative study of the experiences of men and women in Saudi Arabia. Frontiers in Psychology, 17, Article 1794123.",
+      "Alwulaii وAlasiri، صورة الجسد وتقدير الذات، Frontiers in Psychology، ٢٠٢٦",
       "https://doi.org/10.3389/fpsyg.2026.1794123"
     ]
   ],
@@ -191,7 +191,7 @@ window.MAG.references = {
   ],
   "patient": [
     [
-      "العنزي، نورة فرحان وآخرون (2024). دراسة سعودية عن معدلات ومحددات الرضا بعد إجراءات تجميل الوجه غير الجراحية. مجلة الجراحة التجميلية والترميمية - النسخة العالمية.",
+      "نورة العنزي وآخرون، الرضا بعد إجراءات تجميل الوجه غير الجراحية في السعودية، ٢٠٢٤",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10852392/"
     ],
     [
@@ -203,7 +203,7 @@ window.MAG.references = {
       "https://www.alyaum.com/articles/6385355/"
     ],
     [
-      "صحيفة الاقتصادية. \"إقبال على عمليات تجميل أسعارها تبدأ من 30 ألف ريال.. الرغبة تهزم التكلفة\"، تصريح محمد نايف الصبحي (13 يونيو 2026).",
+      "الاقتصادية، إقبال على عمليات تجميل أسعارها تبدأ من ٣٠ ألف ريال، ١٣ يونيو ٢٠٢٦",
       "https://www.aleqt.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A5%D9%82%D8%A8%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%AA%D8%AC%D9%85%D9%8A%D9%84-%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1%D9%87%D8%A7-%D8%AA%D8%A8%D8%AF%D8%A3-%D9%85%D9%86-30-%D8%A3%D9%84%D9%81-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%BA%D8%A8%D8%A9-%D8%AA%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%AA%D9%83%D9%84%D9%81%D8%A9-10714"
     ],
     [
@@ -211,11 +211,11 @@ window.MAG.references = {
       "https://www.okaz.com.sa/investigation/na/2220041"
     ],
     [
-      "مجلة Medical Humanities. \"The anonymity paradox in patient engagement: reputation, risk and web-based public feedback\"، دراسة نوعية (2016).",
+      "Medical Humanities، إخفاء هوية المرضى عند تقييم الرعاية، ٢٠١٦",
       "https://pubmed.ncbi.nlm.nih.gov/26879526/"
     ],
     [
-      "مجلة BMJ Global Health. \"Bias in patient satisfaction surveys: a threat to measuring healthcare quality\"، دراسة تجريبية (2018).",
+      "BMJ Global Health، التحيّز في استطلاعات رضا المرضى، ٢٠١٨",
       "https://pubmed.ncbi.nlm.nih.gov/29662696/"
     ],
     [
@@ -231,7 +231,7 @@ window.MAG.references = {
       "https://www.plasticsurgery.org/for-medical-professionals/publications/psn-extra/news/fda-recognizes-the-psf-supported-face-q-as-a-medical-device-development-tool"
     ],
     [
-      "وزارة الصحة السعودية، التوعية الصحية بالأمراض الجلدية، «الفيلر»، يتناول استخدامات مواد التعبئة الجلدية ومخاطرها وآثارها الجانبية.",
+      "وزارة الصحة السعودية، الفيلر واستخداماته ومخاطره",
       "https://www.moh.gov.sa/HealthAwareness/EducationalContent/Diseases/Dermatology/Pages/Filler.aspx"
     ]
   ],
@@ -248,7 +248,7 @@ window.MAG.references = {
   "maram-alsulami-dialogue": [],
   "social-pressure": [
     [
-      "Alwulaii, A. N., & Alasiri, A. M. (2026). Body image and self-esteem under social beauty norms: A qualitative study of the experiences of men and women in Saudi Arabia. Frontiers in Psychology, 17, Article 1794123.",
+      "Alwulaii وAlasiri، صورة الجسد وتقدير الذات، Frontiers in Psychology، ٢٠٢٦",
       "https://doi.org/10.3389/fpsyg.2026.1794123"
     ]
   ],
@@ -282,57 +282,57 @@ window.MAG.references = {
     ],
     [
       "أزهار محمد علالي، استشارية الأمراض الجلدية والليزر والتجميل",
-      "https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view",
+      "https://docs.google.com/document/d/1sZ6OLCOe0Bg5V1kmnI48A8hb2jW_6lT1dOcBCsQ2lDw/edit?usp=drivesdk",
       "مقابلة"
     ],
     [
       "غادة عماد، أخصائية تغذية",
-      "https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view",
+      "https://docs.google.com/document/d/1dQMXQhoROYMvzj6uduvyK0IdKw274y1rwjN9KJJU8O4/edit?usp=drivesdk",
       "مقابلة"
     ],
     [
       "منى هلال، تجربة مع السعي إلى النحافة",
-      "https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view",
+      "https://docs.google.com/document/d/1nQ7i5M8BX04nccIfFNDx-peFkiKc-tj7GprbkIiVcE0/edit?usp=drivesdk",
       "مقابلة"
     ],
     [
       "هناء مسعد، تجربة مع الفيلر",
-      "https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view",
+      "https://docs.google.com/document/d/1ZrjvTbrMxSbMaFF4c8CyanBNDRrLNBJ-RfIFUwnO4iI/edit?usp=drivesdk",
       "مقابلة"
     ],
     [
       "سمية عبدالله، تجربة مع التان",
-      "https://drive.google.com/file/d/1C5IH1KqDZhvBRGZBY0IW6NoxdLOrAko4/view",
+      "https://docs.google.com/document/d/1CX7TYpRMRckSEmn9--tDuL1xBpA40rcYocgVsWrSeBI/edit?usp=drivesdk",
       "مقابلة"
     ]
   ],
   "ageing": [
     [
-      "منظمة الصحة العالمية، «الشيخوخة – التمييز على أساس السن»، مادة توعوية بنظام سؤال وجواب تتناول تأثير الصور النمطية المرتبطة بالعمر في نظرة الأفراد إلى أنفسهم وصحتهم النفسية ورفاههم الاجتماعي، 28 أبريل 2025.",
+      "منظمة الصحة العالمية، التمييز على أساس السن، ٢٨ أبريل ٢٠٢٥",
       "https://www.who.int/ar/news-room/questions-and-answers/item/ageing-ageism"
     ]
   ],
   "hadeer-safe-cosmetic-decision": [
     [
-      "وزارة الصحة السعودية، التوعية الصحية بالأمراض الجلدية، «الفيلر»، يتناول استخدامات مواد التعبئة الجلدية ومخاطرها وآثارها الجانبية.",
+      "وزارة الصحة السعودية، الفيلر واستخداماته ومخاطره",
       "https://www.moh.gov.sa/HealthAwareness/EducationalContent/Diseases/Dermatology/Pages/Filler.aspx"
     ]
   ],
   "non-surgery": [
     [
-      "الجمعية الدولية لجراحة التجميل (ISAPS)، المسح العالمي للإجراءات التجميلية لعام 2025، الإحصاءات الخاصة بالإجراءات الجراحية وغير الجراحية التي يجريها جراحو التجميل، 2026.",
+      "ISAPS، المسح العالمي للإجراءات التجميلية لعام ٢٠٢٥، إصدار ٢٠٢٦",
       "https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2025-full-report-and-press-releases/"
     ],
     [
-      "صحيفة عكاظ، بدرية آل عمر، «تجميل أم علاج.. أين الحقيقة؟»، يتضمن تصريحات الدكتورة ديانا القاضي حول انتشار التجميل غير الجراحي وتأثير وسائل التواصل الاجتماعي وأهمية التشخيص الطبي، 16 أكتوبر 2026.",
+      "بدرية آل عمر، «تجميل أم علاج.. أين الحقيقة؟»، عكاظ، ١٦ أكتوبر ٢٠٢٦",
       "https://www.okaz.com.sa/investigation/na/2270992"
     ],
     [
-      "وزارة الصحة السعودية، التوعية الصحية بالأمراض الجلدية، «البوتوكس»، يتناول الاستخدامات العلاجية والتجميلية ومدة استمرار النتائج والآثار الجانبية.",
+      "وزارة الصحة السعودية، البوتوكس واستخداماته",
       "https://www.moh.gov.sa/HealthAwareness/EducationalContent/Diseases/Dermatology/Pages/Botox.aspx"
     ],
     [
-      "وزارة الصحة السعودية، التوعية الصحية بالأمراض الجلدية، «الفيلر»، يتناول استخدامات مواد التعبئة الجلدية ومخاطرها وآثارها الجانبية.",
+      "وزارة الصحة السعودية، الفيلر واستخداماته ومخاطره",
       "https://www.moh.gov.sa/HealthAwareness/EducationalContent/Diseases/Dermatology/Pages/Filler.aspx"
     ],
     [
@@ -374,7 +374,7 @@ window.MAG.references = {
       "https://www.moh.gov.sa/eServices/Licences/Documents/10.pdf"
     ],
     [
-      "Taishan et al. (2024). The Effect and Implication of Social Media Platforms on Cosmetic Facial Plastic Surgery Among Females in Saudi Arabia. Cureus, 16(5), e60137.",
+      "Taishan وآخرون، أثر منصات التواصل في تجميل الوجه لدى النساء في السعودية، Cureus، ٢٠٢٤",
       "https://assets.cureus.com/uploads/original_article/pdf/251482/20240512-27472-1l14c6w.pdf"
     ],
     [
@@ -421,7 +421,7 @@ window.MAG.references = {
   ],
   "travel": [
     [
-      "المراكز الأمريكية لمكافحة الأمراض والوقاية منها، «النتائج السلبية لإجراءات التجميل المرتبطة بالسفر بين المقيمين في الولايات المتحدة، ٢٠١٤–٢٠٢٤»، مجلة الأمراض المعدية الناشئة، يونيو ٢٠٢٦",
+      "CDC، مضاعفات السفر لإجراءات التجميل لدى المقيمين في الولايات المتحدة ٢٠١٤–٢٠٢٤، يونيو ٢٠٢٦",
       "https://wwwnc.cdc.gov/eid/article/32/6/25-1883_article"
     ]
   ],
@@ -437,7 +437,7 @@ window.MAG.references = {
       "https://pubmed.ncbi.nlm.nih.gov/37962261/"
     ],
     [
-      "Centers for Disease Control and Prevention (CDC). (June 2026). Adverse Outcomes of Travel-Related Cosmetic Procedures among US Residents, 2014–2024.",
+      "CDC، مضاعفات السفر لإجراءات التجميل لدى المقيمين في الولايات المتحدة ٢٠١٤–٢٠٢٤، يونيو ٢٠٢٦",
       "https://wwwnc.cdc.gov/eid/article/32/6/25-1883_article"
     ],
     [
@@ -451,7 +451,7 @@ window.MAG.references = {
       "https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication"
     ],
     [
-      "مجلة Dermatologic Surgery، دراسة علمية حول اعتبارات السلامة والمضاعفات المرتبطة بتقنية الميكرونيدلينغ بالترددات الراديوية (Radiofrequency Microneedling)، سبتمبر 2026.",
+      "Dermatologic Surgery، سلامة الوخز بالإبر الدقيقة بالترددات الراديوية، سبتمبر ٢٠٢٦",
       "https://pubmed.ncbi.nlm.nih.gov/42430734/"
     ],
     [
@@ -461,7 +461,7 @@ window.MAG.references = {
   ],
   "cosmetic-choice-or-conformity": [
     [
-      "Holland, G., & Tiggemann, M. (2016). A systematic review of the impact of the use of social networking sites on body image and disordered eating outcomes. Body Image, 17, 100–110.",
+      "Holland وTiggemann، مواقع التواصل وصورة الجسد واضطرابات الأكل، Body Image، ٢٠١٦",
       "https://pubmed.ncbi.nlm.nih.gov/26995158/"
     ]
   ],
@@ -483,35 +483,35 @@ window.MAG.references = {
   ],
   "postoperative-recovery": [
     [
-      "الجمعية الدولية للتعافي المعزز بعد الجراحة (ERAS® Society) – الإرشادات السريرية للتعافي المعزز في جراحات ترميم وتجميل الثدي: Consensus Review of Optimal Perioperative Care in Breast Reconstruction: Enhanced Recovery after Surgery (ERAS) Society Recommendations",
+      "جمعية ERAS، إرشادات التعافي المعزّز في جراحة ترميم الثدي",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC9074892/"
     ],
     [
-      "Sauro وآخرون، JAMA Network Open، ٢٠٢٤. مراجعة منهجية وتحليل تلوي لتجارب عشوائية حول أثر بروتوكولات التعافي المعزّز في الإقامة والمضاعفات والوفيات.",
+      "Sauro وآخرون، أثر التعافي المعزّز في نتائج الجراحة، ٢٠٢٤، نسخة PMC",
       "https://pmc.ncbi.nlm.nih.gov/articles/PMC11195621/"
     ],
     [
-      "دورية الجراحة المجهرية الترميمية (Journal of Reconstructive Microsurgery) – المراجعة المنهجية لبروتوكولات التعافي المعزز بعد جراحات تجميل وترميم الثدي: Enhanced Recovery after Surgery in Breast Reconstruction: A Systematic Review",
+      "Journal of Reconstructive Microsurgery، مراجعة التعافي المعزّز بعد ترميم الثدي",
       "https://pubmed.ncbi.nlm.nih.gov/31370092/"
     ],
     [
-      "مجلة الجراحة التجميلية (Aesthetic Surgery Journal) – تطبيق بروتوكولات التعافي المعزز (ERAS) وتسكين الألم متعدد الوسائط في جراحات التجميل ونحت القوام: Era of ERAS (Enhanced Recovery After Surgery): Refinements and Widening Indications",
+      "Aesthetic Surgery Journal، عدد خاص بالتعافي المعزّز، ٢٠٢٤",
       "https://academic.oup.com/asj/issue/44/Supplement_1"
     ],
     [
-      "الجمعية الأوروبية للتغذية السريرية والأيض (ESPEN) – الدليل الإرشادي للتغذية السريرية في الجراحة: ESPEN Practical Guideline: Clinical Nutrition in Surgery",
+      "ESPEN، الدليل العملي للتغذية السريرية في الجراحة، ٢٠٢١",
       "https://pubmed.ncbi.nlm.nih.gov/34242915/"
     ],
     [
-      "مراكز مكافحة الأمراض والوقاية منها (CDC) – إرشادات الوقاية من عدوى موضع الجراحة وعلامات الإنذار بعد العمليات: Surgical Site Infection (SSI) Basics",
+      "CDC، علامات عدوى موضع الجراحة والوقاية منها",
       "https://www.cdc.gov/surgical-site-infections/about/index.html"
     ],
     [
-      "مراكز مكافحة الأمراض والوقاية منها (CDC) – الأعراض التحذيرية للجلطات الوريدية العميقة (DVT) والانسداد الرئوي (PE) بعد الجراحة: Deep Vein Thrombosis and Pulmonary Embolism | CDC Yellow Book",
+      "CDC، الجلطات الوريدية العميقة والانسداد الرئوي",
       "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/deep-vein-thrombosis-and-pulmonary-embolism.html"
     ],
     [
-      "النص الأصلي للمراجعة في JAMA Network Open، ٢٠٢٤. Enhanced Recovery After Surgery Guidelines and Hospital Length of Stay, Readmission, Complications, and Mortality.",
+      "Sauro وآخرون، التعافي المعزّز ومدة الإقامة والمضاعفات، JAMA Network Open، ٢٠٢٤",
       "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2820097"
     ],
     [
@@ -529,7 +529,7 @@ window.MAG.references = {
   ],
   "stats": [
     [
-      "الجمعية السعودية لجراحة التجميل، إدراج السعودية في المسح العالمي للجمعية الدولية لجراحة التجميل للعام الثاني على التوالي، ٢٠٢٦",
+      "الجمعية السعودية لجراحة التجميل، إدراج السعودية في مسح ISAPS للعام الثاني، ٢٠٢٦",
       "https://plasticsurgery.sa/NewsDetails.html?slug=2026-10-03-saudi-arabia-included-in-the-isaps-global-survey-for-the-second-consecutive-year"
     ]
   ]

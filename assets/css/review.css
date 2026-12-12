@@ -11,13 +11,13 @@ html .ticker{background:#382640;color:#fff}
 .art .art-body p,.art .art-body li{color:var(--ink)}
 .art .art-body a[href],.art .bibliography a[href]{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;overflow-wrap:anywhere}
 .art .art-body a:hover,.art .bibliography a:hover{text-decoration-thickness:2px;background:var(--wash)}
-.art .bibliography{padding:1.25rem;background:var(--paper);border-block-start:4px solid var(--stroke);color:var(--ink);font-size:1rem;line-height:1.9;border-radius:12px;margin-block:2rem}
+.art .bibliography{padding:1.25rem;background:var(--paper);border-block-start:4px solid var(--stroke);color:var(--ink);font-size:.9rem;line-height:1.75;border-radius:12px;margin-block:2rem}
 .art .bibliography ol{padding-inline-start:1.5rem;list-style:arabic-indic;margin:0}
-.art .bibliography li{color:var(--ink);overflow-wrap:anywhere;padding-block:.72em;border-bottom:1px solid var(--line);text-align:start;line-height:1.85}
+.art .bibliography li{color:var(--ink);overflow-wrap:anywhere;font-size:inherit;padding-block:.45em;border-bottom:1px solid var(--line);text-align:start;line-height:1.85}
 .art .bibliography li:last-child{border:none}
 .bibliography li::marker,.bibliography strong{color:var(--acc);font-weight:700}
 .bibliography strong{background:var(--wash);border-radius:6px;padding:0 .42em}
-.art .bibliography a[href]{display:inline-block;font-size:.94rem;margin-inline-start:.3em}
+.art .bibliography a[href]{display:inline-block;font-size:inherit;margin-inline-start:.3em}
 .art .bibliography a:after{content:' ↗'}
 .art-body .dialogue-intro{border-inline-start:4px solid var(--stroke);padding-inline-start:1em;margin-bottom:1.6em}
 .art-body :is(.booking,.survey-result,.procedure-bars,.voices,.recovery-data,.inline-photo){display:block;margin:2em 0;background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid var(--line);padding:clamp(16px,4vw,32px);font:400 1em/1.75 var(--bf);text-align:start;color:var(--ink)}
@@ -70,3 +70,5 @@ html .ticker{background:#382640;color:#fff}
  .art .booking ol li:last-child::before{width:50%}
  .art .booking li::after{top:14px;inset-inline-start:calc(50% - 34px)}
 }
+
+.art .bibliography h2{font-size:1.18rem;margin:0 0 .45rem}
