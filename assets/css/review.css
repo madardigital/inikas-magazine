@@ -72,3 +72,4 @@ html .ticker{background:#382640;color:#fff}
 }
 
 .art .bibliography h2{font-size:1.18rem;margin:0 0 .45rem}
+html[data-theme="light"] #main a.btn[href="#/quiz"]{color:#fff!important;background:#493451;font-weight:700;text-decoration:none!important}
