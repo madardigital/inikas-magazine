@@ -109,7 +109,7 @@
  };
  const travelLead='كشفت دراسة علمية نُشرت في يونيو ٢٠٢٦ بمجلة الأمراض المعدية الناشئة التابعة للمراكز الأمريكية لمكافحة الأمراض والوقاية منها (CDC)، عن مخاطر صحية مرتبطة بالسفر لإجراء عمليات التجميل، وذلك بعد مراجعة سجلات المضاعفات الصحية لدى أشخاص مقيمين في الولايات المتحدة خلال الفترة من ٢٠١٤ إلى ٢٠٢٤.';
  const external={
-  travel:['دراسة علمية'],ai:[,, 'الهيئة العامة للغذاء والدواء السعودية','eCosma','معالجة اللغة الطبيعية','أتمتة العمليات الروبوتية','الرؤية الحاسوبية'],
+  travel:['دراسة علمية'],ai:['الهيئة العامة للغذاء والدواء السعودية','eCosma','معالجة اللغة الطبيعية','أتمتة العمليات الروبوتية','الرؤية الحاسوبية'],
   beauty:['موقع «الحدث»','مجلة ELLE العربية'],health:['وزارة الصحة','مركز اتصال الصحة (937)'],stats:['المسح العالمي'],reach:['REACH'],tech:['الجزيرة نت'],
   harm:['حقوق المرضى','937',,,,'القضاء المختص'],
   offers:['جمانة الحازمي','إيمان أحمد','وزارة الصحة','أعادت وزارة الصحة التذكير','مجمع عيادات عالم الطب','عيادات حُسن',,'الأجهزة الطبية'],
@@ -127,10 +127,34 @@
   'dalia-reconstructive-surgery':['الندوب العميقة'],rimas:['الندبة'],'hadeer-safe-cosmetic-decision':['الفيلر']
  };
  // Keep the supplied manuscripts intact. Remove their source blocks before linking prose.
+ const covers={
+  "influencers": [
+    "assets/images/influencers.jpg",
+    "صانعة محتوى تسجّل مقطعًا عن التجميل أمام هاتفها",
+    "50% 40%"
+  ],
+  "stereotype": [
+    "assets/images/stereotype.jpg",
+    "امرأة تنظر إلى انعكاسها في مرآة",
+    "50% 45%"
+  ],
+  "dalia-reconstructive-surgery": [
+    "assets/images/dalia-reconstructive-surgery.jpg",
+    "جرّاحان أثناء إجراء عملية جراحية",
+    "50% 35%"
+  ],
+  "postoperative-recovery": [
+    "assets/images/postoperative-recovery.jpg",
+    "مرافقة مريضة على سرير متحرّك في ممر المستشفى",
+    "50% 47%"
+  ]
+};
  for(const a of M.articles){
+  if(covers[a.id]){[a.img,a.alt,a.pos]=covers[a.id];a.imgNote="صورة توضيحية"}
   const box=document.createElement('template');
   box.innerHTML=a.bodyHtml||'';
   const content=box.content;
+  if(a.id==='stereotype')content.querySelector('.collage')?.remove();
   const cut=content.querySelector('.refs')||[...content.querySelectorAll('h2')].find(h=>/^المصادر|^المراجع/.test(h.textContent.trim()));
   if(cut){while(cut.nextSibling)cut.nextSibling.remove();cut.remove()}
   if(a.id==='travel'){content.querySelector('p').textContent=travelLead;a.excerpt=travelLead}
@@ -165,25 +189,24 @@
   if(id==='influencers'&&body.querySelector('.survey-result'))body.querySelector('.survey-result').innerHTML='<figcaption>كيف أثّرت إعلانات الجرّاحين في القرار؟</figcaption><div><b dir="ltr">42.6%</b><span><strong>٢٤٢ من أصل ٥٦٨ امرأة في السعودية</strong>ذكرن أن إعلانات جرّاحي التجميل عن أعمالهم أثّرت في قرارهن أو تفكيرهن في إجراء جراحة تجميلية للوجه.</span></div><small>السؤال عن إعلانات الجرّاحين تحديدًا، ولا يقيس أثر المؤثرين وحدهم. '+source(5,'Taishan وآخرون، Cureus، ٢٠٢٤')+'</small>';
   if(id==='non-surgery'){
    after('17.3','<figure class="procedure-bars"><figcaption>الإجراءات التجميلية حول العالم في ٢٠٢٥</figcaption><div>جراحية <b>١٧٫٩ مليون</b></div><meter max="20" value="17.9">17.9</meter><div>غير جراحية <b>١٧٫٣ مليون</b></div><meter max="20" value="17.3">17.3</meter><small>تقديرات لعدد الإجراءات التي أجراها جرّاحو التجميل، وفق '+source(0,'المسح العالمي للجمعية الدولية لجراحة التجميل')+'.</small></figure>');
-   after('الفواصل الزمنية',photo('harm-0.webp','استخدام جهاز الليزر على الجلد'))
+   after('الفواصل الزمنية',photo('skin-laser.jpg','جلسة عناية بالبشرة مع استخدام نظارات واقية'))
   }
   if(id==='patient'){
    after('1171','<figure class="voices"><figcaption>ماذا يقيس سؤال الرضا؟</figcaption><div><section><strong>تجربة الخدمة</strong>هل فهمت التعليمات؟ وهل استطعت التواصل مع الطبيب عند الحاجة؟</section><section><strong>نتيجة الإجراء</strong>بعد أن اتضحت النتيجة، كيف وجدتها مقارنة بما توقعته؟</section></div><small>سؤالان توضيحيان من مضمون التقرير. شملت '+source(0,'الدراسة السعودية (٢٠٢٤)')+' ١٬١٧١ مشاركًا خضعوا لإجراءات غير جراحية للوجه.</small></figure>');
-   after('محمد نايف الصبحي',photo('interview-rimas.jpg','مراجعة تناقش مع الطبيبة تفاصيل الرعاية'))
+   after('محمد نايف الصبحي',photo('patient-feedback.jpg','طبيبة تستمع إلى مراجعة أثناء الاستشارة'))
   }
   if(id==='postoperative-recovery'){
    after('74 تجربة','<figure class="recovery-data"><figcaption>ماذا تغيّر مع مسارات التعافي المعزّز؟</figcaption><dl><div><dt>٢٧٪</dt><dd>انخفاض نسبي في خطر المضاعفات خلال ٣٠ يومًا</dd></div><div><dt>١٫٨٨ يوم</dt><dd>متوسط النقص في مدة الإقامة بالمستشفى</dd></div></dl><small>مقارنة بالرعاية المعتادة. شملت المراجعة تخصصات جراحية متعددة، وتختلف النتائج بحسب العملية. '+source(7,'Sauro وآخرون، JAMA Network Open، ٢٠٢٤')+'</small></figure>');
-   after('المسكنات الأفيونية',photo('report-cosmetic-complications.jpg','أدوات جراحية على غطاء معقّم'))
+   after('المسكنات الأفيونية',photo('recovery-care.jpg','أحد أفراد فريق الرعاية يمسك بيد مريض على سرير المستشفى'))
   }
   if(refs.length){
-   const ordered=id==='ai'?[...refs.slice(2),...refs.slice(0,2)]:refs;
+   const ordered=refs;
    const entries=ordered.filter(Boolean).map(([text,u,kind])=>'<li>'+(kind?'<strong>'+kind+'</strong> ':'')+escape(text)+(u?' '+link(u,kind==='مقابلة'?'نص المقابلة':kind==='فيديو'?'مشاهدة المقطع':'فتح المصدر'):'')+'</li>').join('');
    body.insertAdjacentHTML('afterend','<section class="srcs bibliography" id="refs"><h2>المصادر والمراجع</h2><ol>'+entries+'</ol></section>')
   }
  }
 
  function chart(title,rows,note){const max=Math.max(...rows.map(r=>r[1]));return '<figure class="interactive-box editorial-chart"><figcaption><h2>'+title+'</h2></figcaption>'+rows.map(r=>'<div class="bar-row"><span>'+r[0]+'</span><div class="bar-track"><i style="width:'+(r[1]/max*100)+'%"></i></div><strong>'+r[1].toLocaleString('en-US')+'</strong></div>').join('')+'<p class="chart-note">'+note+'</p></figure>';}
- function media(id,label,src,poster){return '<figure class="interactive-box inline-media"><figcaption><h2>'+label+'</h2></figcaption><video controls playsinline preload="metadata" poster="'+poster+'"><source src="'+src+'" type="video/mp4"></video><p>'+link('#/a/'+id,'الحوار الكامل: '+get(id).title)+'</p></figure>';}
  M.enhanceArticle=(root,a)=>{
   const body=root.querySelector('.art-body');if(!body)return;
   prepare(body,a);
@@ -200,9 +223,6 @@
   if(a.id==='influencers'){let heading=[...body.querySelectorAll('h2')].find(h=>h.textContent.includes('المصادر'));if(heading)heading.insertAdjacentHTML('beforebegin',M.quizHTML());else extra+=M.quizHTML();}
   if(a.id==='beauty-bill')inlineAfter('عيادات كيوبيلا',chart('أمثلة أسعار الإجراءات التجميلية بالريال السعودي',[['فيلر جوفيديرم 1 مل',699],['بوتوكس الوجه',899],['ليزر كامل الجسم',1400],['فيلر 1 مل',1850],['بوتوكس التجاعيد',2000]],'أسعار منشورة في نوفمبر 2026 بحسب التقرير؛ تختلف حسب العيادة والخدمة ولا تمثل متوسطًا للسوق.'));
   if(a.id==='cosmetic-complications-studies')inlineAfter('لا تمثل هذه الأرقام','<figure class="interactive-box editorial-chart"><h2>ماذا رصدت الدراسات؟</h2><div class="stat-pair"><div><strong>589</strong><p>حالة مضاعفات في مراجعة 44 دراسة (2023)</p>'+link('https://pubmed.ncbi.nlm.nih.gov/37962261/','المراجعة العلمية')+'</div><div><strong>145</strong><p>مريضًا في استشارات CDC (2014–2024)</p>'+link(url.travel,'دراسة CDC')+'</div></div><p class="chart-note">عينتان مستقلتان لا تصلحان للمقارنة المباشرة أو لحساب نسبة حدوث المضاعفات.</p></figure>');
-  // full relevant dialogue embedded alongside the written material; no fabricated excerpts.
-  if(a.id==='stereotype')inlineAfter('معايير الجمال',media('maram-alsulami-dialogue','استمع إلى بداية حوار الأخصائية الاجتماعية','assets/media/maram-opening.mp4','assets/images/dialogue-maram.jpg'));
-  if(a.id==='dalia-reconstructive-surgery')inlineAfter('الترميم',media('doctor-experience-impact','شاهد بداية الحوار مع الدكتور محمد الأيوبي','assets/media/rawan-opening.mp4','assets/images/dialogue-rawan.jpg'));
   if(extra)body.insertAdjacentHTML('beforeend','<div class="editorial-extras">'+extra+'</div>');
   finish(root,body,a);
   const rel=root.querySelector('.related');if(rel){rel.insertAdjacentHTML('beforebegin',readerHTML(a));initReader(root,a)}

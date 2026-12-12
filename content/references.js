@@ -395,14 +395,6 @@ window.MAG.references = {
   ],
   "ai": [
     [
-      "الهيئة العامة للغذاء والدواء عبر نبض: التحول الرقمي في سلامة الأدوية ومستحضرات التجميل",
-      "https://nabd.com/s/165207078-16ec0e"
-    ],
-    [
-      "صحيفة أشجان: الغذاء والدواء تقود التحول الرقمي في تنظيم سلامة الأدوية ومستحضرات التجميل",
-      "https://ashjan-fn.com/الغذاء-والدواء-تقود-التحول-الرقمي-في/"
-    ],
-    [
       "الهيئة العامة للغذاء والدواء، التحول الرقمي في تنظيم سلامة الأدوية ومستحضرات التجميل، ديسمبر ٢٠٢٥",
       "https://sfda.gov.sa/ar/news/18778"
     ],
@@ -411,16 +403,20 @@ window.MAG.references = {
       "https://sfda.gov.sa/ar/faq/ماهي-المتطلبات-التي-يجب-استيفائها-لإدراج-منتج-تجميلي؟"
     ],
     [
-      "IBM، ما المقصود بمعالجة اللغة الطبيعية؟",
-      "https://www.ibm.com/sa-ar/think/topics/natural-language-processing"
+      "Microsoft Learn، مقدمة إلى مفاهيم معالجة اللغة الطبيعية",
+      "https://learn.microsoft.com/ar-sa/training/modules/introduction-language/"
     ],
     [
-      "IBM، أنواع أتمتة العمليات الروبوتية",
-      "https://www.ibm.com/sa-ar/think/topics/rpa-types"
+      "Microsoft Learn، تدفقات سطح المكتب وأتمتة العمليات الروبوتية",
+      "https://learn.microsoft.com/ar-sa/training/paths/desktop-flows-robotic-process-automation-power-automate/"
     ],
     [
-      "IBM، ما المقصود برؤية الكمبيوتر؟",
-      "https://www.ibm.com/sa-ar/think/topics/computer-vision"
+      "Microsoft Learn، مقدمة في رؤية الحاسوب",
+      "https://learn.microsoft.com/ar-sa/training/modules/intro-computer-vision-tensorflow/"
+    ],
+    [
+      "صحيفة أشجان: الغذاء والدواء تقود التحول الرقمي في تنظيم سلامة الأدوية ومستحضرات التجميل",
+      "https://ashjan-fn.com/الغذاء-والدواء-تقود-التحول-الرقمي-في/"
     ]
   ],
   "travel": [
