@@ -80,3 +80,15 @@ html[data-theme="light"] #main a.btn[href="#/quiz"]{color:#fff!important;backgro
 [data-theme=dark] .brand img,[data-theme=dark] .hero .logo,[data-theme=dark] .dh img{filter:none}
 [data-theme=dark] .hero .logo,[data-theme=dark] .dh img{filter:url(#inikas-metal)}
 [data-theme=dark] .brand img{filter:url(#inikas-edge)}
+
+/* Dark reading palette */
+:root[data-theme=dark]{
+ --bg:#382e42;--bg2:#46394f;--paper:var(--bg2);--wash:#544260;
+ --ink:#faf5fa;--mut:#ded2e4;--acc:#ebcfff;--plum:#f4e4fd;
+ --mauve:#d6b9e6;--stroke:#c9acd9;--line:rgba(237,219,245,.28);--gl:rgba(56,46,66,.94)
+}
+html[data-theme=dark] body header.top{background:#563e65}
+html[data-theme=dark] .ticker{background:#42324e}
+[data-theme=dark] .hero{background:linear-gradient(135deg,#514060,#3e3249 60%,#473a52)}
+[data-theme=dark] .grad{background-image:linear-gradient(90deg,#efdbfc,#d6b9e6)}
+[data-theme=dark] .foot{background:linear-gradient(135deg,#45364f,#32283c)}
