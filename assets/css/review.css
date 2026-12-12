@@ -78,12 +78,5 @@ html[data-theme="light"] #main a.btn[href="#/quiz"]{color:#fff!important;backgro
 [data-theme=dark] .hero .name-title{color:#e1c0ee}
 .hero .name-story{margin:0 0 1.15rem;max-width:32rem;font-size:1rem;line-height:1.85;color:var(--ink);text-wrap:pretty}
 [data-theme=dark] .brand img,[data-theme=dark] .hero .logo,[data-theme=dark] .dh img{filter:none}
-/* Use the original transparent silhouette only against dark surfaces. */
-@supports (mask-image:url("")) or (-webkit-mask-image:url("")){
-  [data-theme=dark] .hero .logo,[data-theme=dark] .dh img{
-    object-position:-100vw 0;
-    background:linear-gradient(125deg,#d8b8ea 12%,#f2edf5 44%,#cda5e1 64%,#ede8f3 89%);
-    -webkit-mask:url(../images/logo-inikas.png) center/contain no-repeat;
-    mask:url(../images/logo-inikas.png) center/contain no-repeat
-  }
-}
+[data-theme=dark] .hero .logo,[data-theme=dark] .dh img{filter:url(#inikas-metal)}
+[data-theme=dark] .brand img{filter:url(#inikas-edge)}
